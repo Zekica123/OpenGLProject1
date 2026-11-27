@@ -3,11 +3,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-if(EXISTS "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt" AND EXISTS "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt" AND
-  "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt")
+if(EXISTS "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt" AND EXISTS "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt" AND
+  "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt")
   message(VERBOSE
     "Avoiding repeated git clone, stamp file is up to date: "
-    "'/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt'"
+    "'/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt'"
   )
   return()
 endif()
@@ -22,12 +22,12 @@ else()
 endif()
 
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
+  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to remove directory: '/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src'")
+  message(FATAL_ERROR "Failed to remove directory: '/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src'")
 endif()
 
 # try the clone 1 + N times in case there is an odd git clone issue
@@ -42,7 +42,7 @@ while(error_code AND number_of_tries LESS ${max_tries})
   execute_process(
     COMMAND "/usr/bin/git"
             clone --no-checkout --depth 1 --no-single-branch --config "advice.detachedHead=false" "https://github.com/libsdl-org/SDL.git" "sdl3-src"
-    WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps"
+    WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
@@ -58,7 +58,7 @@ endif()
 execute_process(
   COMMAND "/usr/bin/git"
           checkout "release-3.4.16" --
-  WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
+  WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
@@ -71,22 +71,22 @@ if(init_submodules)
   execute_process(
     COMMAND "/usr/bin/git" 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
+    WORKING_DIRECTORY "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to update submodules in: '/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src'")
+  message(FATAL_ERROR "Failed to update submodules in: '/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src'")
 endif()
 
 # Complete success, update the script-last-run stamp file:
 #
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E copy "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt" "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt"
+  COMMAND ${CMAKE_COMMAND} -E copy "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt" "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt'")
+  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitclone-lastrun.txt'")
 endif()

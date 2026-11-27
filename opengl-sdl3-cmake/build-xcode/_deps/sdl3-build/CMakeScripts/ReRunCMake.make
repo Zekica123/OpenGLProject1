@@ -5,27 +5,27 @@ empty:=
 space:= $(empty) $(empty)
 spaceplus:= $(empty)\ $(empty)
 
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/4.4.3/CMakeOBJCCompiler.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/git-data/grabRef.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/.git/HEAD))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/CMakeLists.txt))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/3rdparty.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/FindLibUSB.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake.in))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedEmscriptenCache.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedMSVCCache.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedNokiaNGageCache.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/SDL3Config.cmake.in))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/macros.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlchecks.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcommands.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcompilers.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcpu.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlmanpages.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlplatform.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/include/build_config/SDL_build_config.h.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/include/build_config/SDL_revision.h.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/CMakeFiles/4.4.3/CMakeOBJCCompiler.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/git-data/grabRef.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/.git/HEAD))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/CMakeLists.txt))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/3rdparty.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/FindLibUSB.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake.in))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedEmscriptenCache.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedMSVCCache.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/PreseedNokiaNGageCache.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/SDL3Config.cmake.in))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/macros.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlchecks.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcommands.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcompilers.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlcpu.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlmanpages.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/cmake/sdlplatform.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/include/build_config/SDL_build_config.h.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src/include/build_config/SDL_revision.h.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake))
@@ -73,16 +73,16 @@ TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Mo
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-OBJC.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/WriteBasicConfigVersionFile.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.verify_globs))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.verify_globs))
 
 .NOTPARALLEL:
 
 .PHONY: all VERIFY_GLOBS
 
-all: VERIFY_GLOBS /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.check_cache
+all: VERIFY_GLOBS /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.check_cache
 
 VERIFY_GLOBS:
-	/opt/homebrew/bin/cmake -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/VerifyGlobs.cmake
+	/opt/homebrew/bin/cmake -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/CMakeFiles/VerifyGlobs.cmake
 
-/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.check_cache: $(TARGETS)
-	/opt/homebrew/bin/cmake -S/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake -B/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode
+/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/CMakeFiles/cmake.check_cache: $(TARGETS)
+	/opt/homebrew/bin/cmake -S/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake -B/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode

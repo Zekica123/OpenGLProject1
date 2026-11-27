@@ -5,9 +5,9 @@ empty:=
 space:= $(empty) $(empty)
 spaceplus:= $(empty)\ $(empty)
 
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/4.4.3/CMakeSystem.cmake))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt))
-TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/4.4.3/CMakeSystem.cmake))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt))
+TARGETS += $(subst $(space),$(spaceplus),$(wildcard /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake))
@@ -25,5 +25,5 @@ TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Mo
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake))
 TARGETS += $(subst $(space),$(spaceplus),$(wildcard /opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake))
 
-/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/cmake.check_cache: $(TARGETS)
-	/opt/homebrew/bin/cmake -S/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild -B/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/cmake.check_cache: $(TARGETS)
+	/opt/homebrew/bin/cmake -S/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild -B/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild

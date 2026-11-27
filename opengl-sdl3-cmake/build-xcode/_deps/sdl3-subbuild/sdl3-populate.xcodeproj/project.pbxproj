@@ -7,47 +7,47 @@
 	objects = {
 
 /* Begin PBXAggregateTarget section */
-		0B6838D6BAE080B7885E70DE /* sdl3-populate */ = {
+		9C2768B8CE6116C4B0A439F5 /* sdl3-populate */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 0F3103515E18476A885D7A66 /* Build configuration list for PBXAggregateTarget "sdl3-populate" */;
+			buildConfigurationList = 3B3AFD610C6D46BABC1BE704 /* Build configuration list for PBXAggregateTarget "sdl3-populate" */;
 			buildPhases = (
-				714E7157A29EAABE0F9F4FF5 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir */,
-				BE21D213BD8657E797940922 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download */,
-				49922DE5AB351A7A98AE9886 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update */,
-				863531A45DF9E8C48DF65EFC /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch */,
-				C6ABE06EC14E5C91E4BDC504 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure */,
-				2E309478E405078DBBD72DBD /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build */,
-				2AE636774708BE7A30AE7381 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install */,
-				3007DB2EA12023CFA5B8BEBD /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test */,
-				49D2F7A09E518FB84558CB8B /* Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete */,
-				7A10F4EAD5607DDA01D78CBC /* Generate CMakeFiles/sdl3-populate */,
+				F242FFE7413DF80C3E1D8B09 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir */,
+				F024E4FA71A7F67778184FC0 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download */,
+				B59CE1B8565965F62A161A18 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected */,
+				65B5E9B4F6E268000D352236 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected */,
+				DBCA2C722B3D564EDC23AC75 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure */,
+				34C7DC249ECF8E32F6216E5D /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build */,
+				3D8356F854FE1508236520BC /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install */,
+				54E525B086229F733ECB45A6 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test */,
+				E060D95485208A969FB2B554 /* Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete */,
+				35DE03B2B4E5FC54BB2DF501 /* Generate CMakeFiles/sdl3-populate */,
 			);
 			dependencies = (
-				E458E81973E848D2930F8448 /* PBXTargetDependency */,
+				1BE34A6BB2F444168B242C5A /* PBXTargetDependency */,
 			);
 			name = "sdl3-populate";
 			productName = "sdl3-populate";
 		};
-		43407379865F5CFAD1A384C0 /* ZERO_CHECK */ = {
+		B86E460BD340EAF4DDCF8544 /* ZERO_CHECK */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = E207AF15427B4097BB785D5B /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildConfigurationList = 477D893266F34017BFBFCBD8 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
 			buildPhases = (
-				DED982EB376CAEB7B72E55AD /* Generate CMakeFiles/ZERO_CHECK */,
+				DC5C1E897C102E6C7C753F93 /* Generate CMakeFiles/ZERO_CHECK */,
 			);
 			dependencies = (
 			);
 			name = ZERO_CHECK;
 			productName = ZERO_CHECK;
 		};
-		C8F11A55660FF5EB0F14E087 /* ALL_BUILD */ = {
+		C0938756A1D7D37C3123F4AD /* ALL_BUILD */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = B11F944DC30642A2BE82E35B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildConfigurationList = 63973A94201B4BFDA539738E /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
 			buildPhases = (
-				9EEDFF638223DD736A8E35BE /* Generate CMakeFiles/ALL_BUILD */,
+				7921116E8568795994089BE9 /* Generate CMakeFiles/ALL_BUILD */,
 			);
 			dependencies = (
-				EE17D03887934E8D84C23991 /* PBXTargetDependency */,
-				6228FB42AAB4432CAAA1CA8E /* PBXTargetDependency */,
+				630CB86E38E8400BA658A0C1 /* PBXTargetDependency */,
+				6592B6A33E964C0F9F407C4C /* PBXTargetDependency */,
 			);
 			name = ALL_BUILD;
 			productName = ALL_BUILD;
@@ -55,7 +55,7 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildStyle section */
-		87B3DCEC85964943944FF85A /* Debug */ = {
+		93649486E0B1413BB0ABBED5 /* Debug */ = {
 			isa = PBXBuildStyle;
 			buildSettings = {
 				COPY_PHASE_STRIP = NO;
@@ -65,186 +65,144 @@
 /* End PBXBuildStyle section */
 
 /* Begin PBXContainerItemProxy section */
-		5F0F279404D64647A8E40DC5 /* PBXContainerItemProxy */ = {
+		281878FE47424241994582F0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A243AFD24CFF496E9BD2574F /* Project object */;
+			containerPortal = 3DD596D3EFD84CAF8BF98793 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 43407379865F5CFAD1A384C0;
+			remoteGlobalIDString = B86E460BD340EAF4DDCF8544;
 			remoteInfo = ZERO_CHECK;
 		};
-		71F5E621F61F4BC2A648249F /* PBXContainerItemProxy */ = {
+		7A2EDE947D644A96B4CD1978 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A243AFD24CFF496E9BD2574F /* Project object */;
+			containerPortal = 3DD596D3EFD84CAF8BF98793 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 43407379865F5CFAD1A384C0;
-			remoteInfo = ZERO_CHECK;
-		};
-		7501024B520D4B5CB69823FD /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A243AFD24CFF496E9BD2574F /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 0B6838D6BAE080B7885E70DE;
+			remoteGlobalIDString = 9C2768B8CE6116C4B0A439F5;
 			remoteInfo = "sdl3-populate";
+		};
+		D2FBDBC8C8EE4E7EB9FF5BC3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3DD596D3EFD84CAF8BF98793 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B86E460BD340EAF4DDCF8544;
+			remoteInfo = ZERO_CHECK;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		3B752388A2B347E0A3469383 /* /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
-		73B899D7B1B043DA811C3F82 /* /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		DAB872C2B19442C3A518CE21 /* /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		F12DB3F8B74543E0B8D6A541 /* /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		4A50C3EECFDA4E6FB93E9D99 /* Frameworks */ = {
+		1014440CA70B42DF84B20973 /* ExternalProjectTargets */ = {
 			isa = PBXGroup;
 			children = (
+				83E4E90F3BC844F98B5D174B /* sdl3-populate */,
 			);
-			name = Frameworks;
+			name = ExternalProjectTargets;
 			sourceTree = "<group>";
 		};
-		6503891E659D461680CEC97D /* sdl3-populate */ = {
-			isa = PBXGroup;
-			children = (
-				E30DAE2B9CBA461C944CBADA /* CMake Rules */,
-				3B752388A2B347E0A3469383 /* /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */,
-			);
-			name = "sdl3-populate";
-			sourceTree = "<group>";
-		};
-		689F481BE8A2469287954B88 = {
-			isa = PBXGroup;
-			children = (
-				A45F78EFF351408DBF4973F2 /* ALL_BUILD */,
-				E8237FD8AF11450A9FA38A28 /* ExternalProjectTargets */,
-				8F5FA282F6D64422B51A10D0 /* Products */,
-				4A50C3EECFDA4E6FB93E9D99 /* Frameworks */,
-				EC29E3AE0651474B89555B19 /* Resources */,
-			);
-			sourceTree = "<group>";
-		};
-		8F5FA282F6D64422B51A10D0 /* Products */ = {
+		440B668ABE8A495BBF6D0747 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		93B0EFEACE874A32A7DE47E6 /* CMake Rules */ = {
+		44FC62773CE941B68C9F77E7 /* ALL_BUILD */ = {
 			isa = PBXGroup;
 			children = (
-			);
-			name = "CMake Rules";
-			sourceTree = "<group>";
-		};
-		A45F78EFF351408DBF4973F2 /* ALL_BUILD */ = {
-			isa = PBXGroup;
-			children = (
-				93B0EFEACE874A32A7DE47E6 /* CMake Rules */,
-				73B899D7B1B043DA811C3F82 /* /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */,
+				DCF029AB3F5240B587F69164 /* CMake Rules */,
+				DAB872C2B19442C3A518CE21 /* /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */,
 			);
 			name = ALL_BUILD;
 			sourceTree = "<group>";
 		};
-		DF6517077F964EA5B2DC90F6 /* sdl3-populate */ = {
+		5F7F6B854AB044FEA3F5E82E /* sdl3-populate */ = {
 			isa = PBXGroup;
 			children = (
-				6503891E659D461680CEC97D /* sdl3-populate */,
+				ABCCFC126F8146D8A6BEC80D /* CMake Rules */,
+				F12DB3F8B74543E0B8D6A541 /* /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeLists.txt */,
 			);
 			name = "sdl3-populate";
 			sourceTree = "<group>";
 		};
-		E30DAE2B9CBA461C944CBADA /* CMake Rules */ = {
+		7F9EE6CBC80C4786A02F4B50 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		83E4E90F3BC844F98B5D174B /* sdl3-populate */ = {
+			isa = PBXGroup;
+			children = (
+				5F7F6B854AB044FEA3F5E82E /* sdl3-populate */,
+			);
+			name = "sdl3-populate";
+			sourceTree = "<group>";
+		};
+		92B2F5F4367D405EBBB59183 = {
+			isa = PBXGroup;
+			children = (
+				44FC62773CE941B68C9F77E7 /* ALL_BUILD */,
+				1014440CA70B42DF84B20973 /* ExternalProjectTargets */,
+				440B668ABE8A495BBF6D0747 /* Products */,
+				7F9EE6CBC80C4786A02F4B50 /* Frameworks */,
+				C9DF5C53FC5441E5AF83DE5B /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		ABCCFC126F8146D8A6BEC80D /* CMake Rules */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = "CMake Rules";
 			sourceTree = "<group>";
 		};
-		E8237FD8AF11450A9FA38A28 /* ExternalProjectTargets */ = {
-			isa = PBXGroup;
-			children = (
-				DF6517077F964EA5B2DC90F6 /* sdl3-populate */,
-			);
-			name = ExternalProjectTargets;
-			sourceTree = "<group>";
-		};
-		EC29E3AE0651474B89555B19 /* Resources */ = {
+		C9DF5C53FC5441E5AF83DE5B /* Resources */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
+		DCF029AB3F5240B587F69164 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXProject section */
-		A243AFD24CFF496E9BD2574F /* Project object */ = {
+		3DD596D3EFD84CAF8BF98793 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2700;
 			};
-			buildConfigurationList = 9B355D0DA8384A9BBB2915C6 /* Build configuration list for PBXProject "sdl3-populate" */;
+			buildConfigurationList = 113C8E25267D419CB8548469 /* Build configuration list for PBXProject "sdl3-populate" */;
 			buildSettings = {
 			};
 			buildStyles = (
-				87B3DCEC85964943944FF85A /* Debug */,
+				93649486E0B1413BB0ABBED5 /* Debug */,
 			);
 			compatibilityVersion = "Xcode 3.2";
 			hasScannedForEncodings = 0;
-			mainGroup = 689F481BE8A2469287954B88;
+			mainGroup = 92B2F5F4367D405EBBB59183;
 			projectDirPath = .;
 			projectRoot = "";
 			targets = (
-				C8F11A55660FF5EB0F14E087 /* ALL_BUILD */,
-				0B6838D6BAE080B7885E70DE /* sdl3-populate */,
-				43407379865F5CFAD1A384C0 /* ZERO_CHECK */,
+				C0938756A1D7D37C3123F4AD /* ALL_BUILD */,
+				9C2768B8CE6116C4B0A439F5 /* sdl3-populate */,
+				B86E460BD340EAF4DDCF8544 /* ZERO_CHECK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		2AE636774708BE7A30AE7381 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
-  /opt/homebrew/bin/cmake -E echo_append
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-install
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		2E309478E405078DBBD72DBD /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
-  /opt/homebrew/bin/cmake -E echo_append
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-build
-fi
-";
-			showEnvVarsInLog = 0;
-		};
 		2FE657131A717DC0CC2F06F1 = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -260,23 +218,43 @@ fi
 exit 0";
 			showEnvVarsInLog = 0;
 		};
-		3007DB2EA12023CFA5B8BEBD /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test */ = {
+		34C7DC249ECF8E32F6216E5D /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test";
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build";
 			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build"			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e
 if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
   /opt/homebrew/bin/cmake -E echo_append
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-test
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-build
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		35DE03B2B4E5FC54BB2DF501 /* Generate CMakeFiles/sdl3-populate */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete"			);
+			name = "Generate CMakeFiles/sdl3-populate";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/sdl3-populate"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
 fi
 ";
 			showEnvVarsInLog = 0;
@@ -296,109 +274,86 @@ fi
 exit 0";
 			showEnvVarsInLog = 0;
 		};
-		49922DE5AB351A7A98AE9886 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-update-info.txt","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src
-  /opt/homebrew/bin/cmake -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		49D2F7A09E518FB84558CB8B /* Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update"			);
-			name = "Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
-  /opt/homebrew/bin/cmake -E make_directory /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-complete
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-done
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		714E7157A29EAABE0F9F4FF5 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir */ = {
+		3D8356F854FE1508236520BC /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir";
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install";
 			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install"			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e
 if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
-  /opt/homebrew/bin/cmake -Dcfgdir=/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-mkdir
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		7A10F4EAD5607DDA01D78CBC /* Generate CMakeFiles/sdl3-populate */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete"			);
-			name = "Generate CMakeFiles/sdl3-populate";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/sdl3-populate"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		863531A45DF9E8C48DF65EFC /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-patch-info.txt"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
   /opt/homebrew/bin/cmake -E echo_append
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-patch
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-install
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		54E525B086229F733ECB45A6 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
+  /opt/homebrew/bin/cmake -E echo_append
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-test
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		65B5E9B4F6E268000D352236 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-patch-info.txt"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  /opt/homebrew/bin/cmake -E echo_append
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-patch_disconnected
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		7921116E8568795994089BE9 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  echo Build\\ all\\ projects
 fi
 ";
 			showEnvVarsInLog = 0;
@@ -418,70 +373,49 @@ fi
 exit 0";
 			showEnvVarsInLog = 0;
 		};
-		9EEDFF638223DD736A8E35BE /* Generate CMakeFiles/ALL_BUILD */ = {
+		B59CE1B8565965F62A161A18 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected */ = {
 			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-			);
-			name = "Generate CMakeFiles/ALL_BUILD";
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-update-info.txt","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected";
 			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ALL_BUILD"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected"			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e
 if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
-  echo Build\\ all\\ projects
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-src
+  /opt/homebrew/bin/cmake -Dcan_fetch=NO -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-update_disconnected
 fi
 ";
 			showEnvVarsInLog = 0;
 		};
-		BE21D213BD8657E797940922 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download */ = {
+		DBCA2C722B3D564EDC23AC75 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt"			);
-			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download";
-			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download"			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "set -e
-if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps
-  /opt/homebrew/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitclone.cmake
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-download
-fi
-";
-			showEnvVarsInLog = 0;
-		};
-		C6ABE06EC14E5C91E4BDC504 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch","/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-cfgcmd.txt"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-cfgcmd.txt"			);
 			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure";
 			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure"			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e
 if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build
   /opt/homebrew/bin/cmake -E echo_append
-  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-configure
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-configure
 fi
 ";
 			showEnvVarsInLog = 0;
 		};
-		DED982EB376CAEB7B72E55AD /* Generate CMakeFiles/ZERO_CHECK */ = {
+		DC5C1E897C102E6C7C753F93 /* Generate CMakeFiles/ZERO_CHECK */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -491,13 +425,77 @@ fi
 			);
 			name = "Generate CMakeFiles/ZERO_CHECK";
 			outputPaths = (
-"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ZERO_CHECK"			);
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ZERO_CHECK"			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e
 if test \"$CONFIGURATION\" = \"Debug\"; then :
-  cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
-  make -f /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeScripts/ReRunCMake.make
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  make -f /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		E060D95485208A969FB2B554 /* Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-build","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-configure","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-install","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-patch_disconnected","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-test","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-update_disconnected"			);
+			name = "Generate CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-complete"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  /opt/homebrew/bin/cmake -E make_directory /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-complete
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-done
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		F024E4FA71A7F67778184FC0 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir","/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/sdl3-populate-gitinfo.txt"			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-download"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps
+  /opt/homebrew/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitclone.cmake
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-download
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		F242FFE7413DF80C3E1D8B09 /* Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir";
+			outputPaths = (
+"/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sdl3-populate-mkdir"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild
+  /opt/homebrew/bin/cmake -Dcfgdir=/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake
+  /opt/homebrew/bin/cmake -E touch /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/$CONFIGURATION$EFFECTIVE_PLATFORM_NAME/sdl3-populate-mkdir
 fi
 ";
 			showEnvVarsInLog = 0;
@@ -505,25 +503,25 @@ fi
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		6228FB42AAB4432CAAA1CA8E /* PBXTargetDependency */ = {
+		1BE34A6BB2F444168B242C5A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 43407379865F5CFAD1A384C0 /* ZERO_CHECK */;
-			targetProxy = 5F0F279404D64647A8E40DC5 /* PBXContainerItemProxy */;
+			target = B86E460BD340EAF4DDCF8544 /* ZERO_CHECK */;
+			targetProxy = 281878FE47424241994582F0 /* PBXContainerItemProxy */;
 		};
-		E458E81973E848D2930F8448 /* PBXTargetDependency */ = {
+		630CB86E38E8400BA658A0C1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 43407379865F5CFAD1A384C0 /* ZERO_CHECK */;
-			targetProxy = 71F5E621F61F4BC2A648249F /* PBXContainerItemProxy */;
+			target = 9C2768B8CE6116C4B0A439F5 /* sdl3-populate */;
+			targetProxy = 7A2EDE947D644A96B4CD1978 /* PBXContainerItemProxy */;
 		};
-		EE17D03887934E8D84C23991 /* PBXTargetDependency */ = {
+		6592B6A33E964C0F9F407C4C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 0B6838D6BAE080B7885E70DE /* sdl3-populate */;
-			targetProxy = 7501024B520D4B5CB69823FD /* PBXContainerItemProxy */;
+			target = B86E460BD340EAF4DDCF8544 /* ZERO_CHECK */;
+			targetProxy = D2FBDBC8C8EE4E7EB9FF5BC3 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		5DEE9B4F5F144C4489031A47 /* Debug */ = {
+		5F069E44254646B7837E8C09 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -545,7 +543,7 @@ fi
 			};
 			name = Debug;
 		};
-		8AC69AB65F0E44CB9F4FA14F /* Debug */ = {
+		86E62F80DCCD4F328BAE2D11 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -567,17 +565,7 @@ fi
 			};
 			name = Debug;
 		};
-		B1C48B7241874A809F353223 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				MACOSX_DEPLOYMENT_TARGET = 26.6;
-				SDKROOT = "";
-				SYMROOT = "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/build";
-			};
-			name = Debug;
-		};
-		BFB7B15317864C12A9E32D62 /* Debug */ = {
+		B6F19CC18D5C42DC99544795 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -599,42 +587,52 @@ fi
 			};
 			name = Debug;
 		};
+		FCF1993EA892466F9F0AE8F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				MACOSX_DEPLOYMENT_TARGET = 26.6;
+				SDKROOT = "";
+				SYMROOT = "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/build";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0F3103515E18476A885D7A66 /* Build configuration list for PBXAggregateTarget "sdl3-populate" */ = {
+		113C8E25267D419CB8548469 /* Build configuration list for PBXProject "sdl3-populate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8AC69AB65F0E44CB9F4FA14F /* Debug */,
+				FCF1993EA892466F9F0AE8F7 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		9B355D0DA8384A9BBB2915C6 /* Build configuration list for PBXProject "sdl3-populate" */ = {
+		3B3AFD610C6D46BABC1BE704 /* Build configuration list for PBXAggregateTarget "sdl3-populate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B1C48B7241874A809F353223 /* Debug */,
+				86E62F80DCCD4F328BAE2D11 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		B11F944DC30642A2BE82E35B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+		477D893266F34017BFBFCBD8 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				5DEE9B4F5F144C4489031A47 /* Debug */,
+				B6F19CC18D5C42DC99544795 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		E207AF15427B4097BB785D5B /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+		63973A94201B4BFDA539738E /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BFB7B15317864C12A9E32D62 /* Debug */,
+				5F069E44254646B7837E8C09 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = A243AFD24CFF496E9BD2574F /* Project object */;
+	rootObject = 3DD596D3EFD84CAF8BF98793 /* Project object */;
 }

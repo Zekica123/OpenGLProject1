@@ -12,10 +12,12 @@ int main()
 
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_PROFILE_MASK, SDL_GL_CONTEXT_PROFILE_CORE);
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_MAJOR_VERSION, 3);
-    SDL_GL_SetAttribute(SDL_GL_CONTEXT_MINOR_VERSION, 2);
+    SDL_GL_SetAttribute(SDL_GL_CONTEXT_MINOR_VERSION, 3);
     SDL_GL_SetAttribute(SDL_GL_STENCIL_SIZE, 8);
+    SDL_GL_SetAttribute(SDL_GL_CONTEXT_FLAGS, SDL_GL_CONTEXT_FORWARD_COMPATIBLE_FLAG);
 
-    SDL_Window* window = SDL_CreateWindow("OpenGL", 800, 600, SDL_WINDOW_OPENGL);
+
+    SDL_Window* window = SDL_CreateWindow("OpenGL", 800, 800, SDL_WINDOW_OPENGL);
     if (window == nullptr) {
         std::cout << "Failed to create SDL Window: " << SDL_GetError() << std::endl;
         SDL_Quit();
@@ -35,26 +37,33 @@ int main()
         SDL_GL_DestroyContext(context);
         SDL_DestroyWindow(window);
         SDL_Quit();
-        return -2;
+        return -2;   
     }
 
+    glViewport(0, 0, 800, 800);
+    // Omogućavanje prozirnosti (4.3 Textures and Transparency)
+    glEnable(GL_BLEND);
+    glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
+
+
+
     float vertices[] = {
-    // positions          // colors                  // texture coords
-         0.5f,  0.5f, 0.0f,  0.471f, 0.733f, 0.851f,   1.0f, 1.0f,  // top right
-         0.5f, -0.5f, 0.0f,  0.365f, 0.588f, 0.8f,   1.0f, 0.0f,  // bottom right
-        -0.5f, -0.5f, 0.0f,  0.231f, 0.349f, 0.659f,   0.0f, 0.0f,  // bottom left
-        -0.5f,  0.5f, 0.0f,  0.145f, 0.153f, 0.541f,   0.0f, 1.0f   // top left
+        // pozicije (x, y, z)    // UV teksturne koordinate (u, v)
+        1.0f,  1.0f, 0.0f,      1.0f, 1.0f, // gore desno
+        1.0f, -1.0f, 0.0f,      1.0f, 0.0f, // dolje desno
+        -1.0f, -1.0f, 0.0f,      0.0f, 0.0f, // dolje lijevo
+        -1.0f,  1.0f, 0.0f,      0.0f, 1.0f  // gore lijevo
     };
 
     unsigned int indices[] = {
-        0, 1, 3,   // first triangle
-        1, 2, 3    // second triangle
+        0, 1, 3, // prvi trokut
+        1, 2, 3  // drugi trokut
     };
 
-
-    GLuint texture;
-    glGenTextures(1, &texture);
-    glBindTexture(GL_TEXTURE_2D, texture);
+    
+    GLuint bgTexture;
+    glGenTextures(1, &bgTexture);
+    glBindTexture(GL_TEXTURE_2D, bgTexture);
 
     // Set texture parameters
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
@@ -62,46 +71,22 @@ int main()
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
 
-    // Load and generate texture
-    int width, height, nrChannels;
-    unsigned char* data = stbi_load("src/container.jpg", &width, &height, 
-                                    &nrChannels, 0);
-    if (!data) {
-        data = stbi_load("container.jpg", &width, &height, &nrChannels, 0);
-    }
-    if (data) {
-        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, width, height, 0, GL_RGB, 
-                    GL_UNSIGNED_BYTE, data);
-        glGenerateMipmap(GL_TEXTURE_2D);
-    } else {
-        std::cout << "Failed to load texture" << std::endl;
-    }
-    stbi_image_free(data);
-
-    // Load and create second texture
-        // Load and create second texture
-    GLuint texture2;
-    glGenTextures(1, &texture2);
-    glBindTexture(GL_TEXTURE_2D, texture2);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
 
     stbi_set_flip_vertically_on_load(true);
-    unsigned char* data2 = stbi_load("src/awesomeface.png", &width, &height, 
-                                    &nrChannels, 0);
-    if (!data2) {
-        data2 = stbi_load("awesomeface.png", &width, &height, &nrChannels, 0);
+    int width, height, nrChannels;
+    unsigned char* data = stbi_load("src/Img/bkg.png", &width, &height, &nrChannels, 0);
+    if (!data) {
+        data = stbi_load("../src/Img/bkg.png", &width, &height, &nrChannels, 0);
     }
-    if (data2) {
-        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, width, height, 0, GL_RGBA, 
-                    GL_UNSIGNED_BYTE, data2);
+
+    if (data) {
+        GLenum format = (nrChannels == 4) ? GL_RGBA : GL_RGB;
+        glTexImage2D(GL_TEXTURE_2D, 0, format, width, height, 0, format, GL_UNSIGNED_BYTE, data);
         glGenerateMipmap(GL_TEXTURE_2D);
     } else {
-        std::cout << "Failed to load texture2" << std::endl;
+        std::cout << "Failed to load background texture: src/Img/bkg.png" << std::endl;
     }
-    stbi_image_free(data2);
+    stbi_image_free(data);
 
     // Generate and bind VAO
     GLuint vao;
@@ -126,22 +111,17 @@ int main()
     glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, ebo);
     glBufferData(GL_ELEMENT_ARRAY_BUFFER, sizeof(indices), indices, GL_STATIC_DRAW);
 
+    const char* vertexShaderSource = R"glsl(#version 330 core
+        layout (location = 0) in vec3 position;
+        layout (location = 1) in vec2 texCoord;
 
-
-    const char* vertexShaderSource = R"glsl(
-        #version 330 core
-        in vec3 position;
-        in vec3 color;
-        in vec2 texCoord;
-
-        out vec3 Color;
         out vec2 TexCoord;
+        uniform vec2 uvOffset;
 
         void main()
         {
             gl_Position = vec4(position, 1.0);
-            Color = color;
-            TexCoord = texCoord;
+            TexCoord = texCoord + uvOffset;
         }
     )glsl";
 
@@ -159,21 +139,19 @@ int main()
         std::cout << "ERROR::SHADER::VERTEX::COMPILATION_FAILED\n" << infoLog << std::endl;
     }
 
-    const char* fragmentShaderSource = R"glsl(
-        #version 330 core
-        in vec3 Color;
+    const char* fragmentShaderSource = R"glsl(#version 330 core
         in vec2 TexCoord;
-
         out vec4 outColor;
 
-        uniform sampler2D ourTexture;
-        uniform sampler2D ourTexture2;
+        uniform sampler2D bgTexture;
 
         void main()
         {
-            vec4 colTex1 = texture(ourTexture, TexCoord);
-            vec4 colTex2 = texture(ourTexture2, TexCoord);
-            outColor = mix(colTex1, colTex2, 0.5);
+            vec4 texColor = texture(bgTexture, TexCoord);
+            if (texColor.rgb == vec3(1.0, 0.0, 1.0)) {
+                discard;
+            }
+            outColor = texColor;
         }
     )glsl";
 
@@ -181,7 +159,6 @@ int main()
     glShaderSource(fragmentShader, 1, &fragmentShaderSource, NULL);
     glCompileShader(fragmentShader);
 
-    // Don't forget error checking here too!
     glGetShaderiv(fragmentShader, GL_COMPILE_STATUS, &success);
     if (!success)
     {
@@ -208,29 +185,18 @@ int main()
     glDeleteShader(vertexShader);
     glDeleteShader(fragmentShader);
 
-    GLint posAttrib = glGetAttribLocation(shaderProgram, "position");
-    glEnableVertexAttribArray(posAttrib);
-    glVertexAttribPointer(posAttrib, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)0);
+    // Atribut 0: pozicija (3 floata, korak 5 * sizeof(float))
+    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)0);
+    glEnableVertexAttribArray(0);
 
-    GLint colAttrib = glGetAttribLocation(shaderProgram, "color");
-    glEnableVertexAttribArray(colAttrib);
-    glVertexAttribPointer(colAttrib, 3, GL_FLOAT, GL_FALSE, 8 * sizeof(float),
-        (void*)(3 * sizeof(float)));
+    // Atribut 1: UV koordinate (2 floata, pomak 3 * sizeof(float))
+    glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)(3 * sizeof(float)));
+    glEnableVertexAttribArray(1);
 
-    // glPolygonMode(GL_FRONT_AND_BACK, GL_FILL);
-
-    GLint texCoordAttrib = glGetAttribLocation(shaderProgram, "texCoord");
-    glEnableVertexAttribArray(texCoordAttrib);
-    glVertexAttribPointer(texCoordAttrib, 2, GL_FLOAT, GL_FALSE, 
-                        8 * sizeof(float), (void*)(6 * sizeof(float)));
-    
     glUseProgram(shaderProgram);
-
-    GLuint textureLocation = glGetUniformLocation(shaderProgram, "ourTexture");
-    GLuint textureLocation2 = glGetUniformLocation(shaderProgram, "ourTexture2");
-
-    glUniform1i(textureLocation, 0);   // Texture unit 0
-    glUniform1i(textureLocation2, 1);  // Texture unit 1
+    glUniform1i(glGetUniformLocation(shaderProgram, "bgTexture"), 0);
+    GLint uvOffsetLoc = glGetUniformLocation(shaderProgram, "uvOffset");
+    glUniform2f(uvOffsetLoc, 0.0f, 0.0f); // Za statičnu pozadinu (0, 0)
 
             
     SDL_Event windowEvent;
@@ -242,18 +208,18 @@ int main()
             }
         }
 
-        glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
+        glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
 
         glUseProgram(shaderProgram);
+
+
         glActiveTexture(GL_TEXTURE0);
-        glBindTexture(GL_TEXTURE_2D, texture);
-        glActiveTexture(GL_TEXTURE1);
-        glBindTexture(GL_TEXTURE_2D, texture2);
-        
+        glBindTexture(GL_TEXTURE_2D, bgTexture);
+
         glBindVertexArray(vao);
         glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
-        
+
         SDL_GL_SwapWindow(window);
     }
 
@@ -261,7 +227,7 @@ int main()
     glDeleteVertexArrays(1, &vao);
     glDeleteBuffers(1, &vbo);
     glDeleteBuffers(1, &ebo);
-    glDeleteTextures(1, &texture);
+    glDeleteTextures(1, &bgTexture);
     glDeleteProgram(shaderProgram);
 
     SDL_GL_DestroyContext(context);

@@ -63,28 +63,28 @@ set_target_properties(SDL3::SDL3-static PROPERTIES
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS DEBUG)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_DEBUG "C;OBJC"
-  IMPORTED_LOCATION_DEBUG "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Debug/libSDL3.a"
+  IMPORTED_LOCATION_DEBUG "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Debug/libSDL3.a"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "Release"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS RELEASE)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_RELEASE "C;OBJC"
-  IMPORTED_LOCATION_RELEASE "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Release/libSDL3.a"
+  IMPORTED_LOCATION_RELEASE "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Release/libSDL3.a"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "MinSizeRel"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS MINSIZEREL)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_MINSIZEREL "C;OBJC"
-  IMPORTED_LOCATION_MINSIZEREL "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/MinSizeRel/libSDL3.a"
+  IMPORTED_LOCATION_MINSIZEREL "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/MinSizeRel/libSDL3.a"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "RelWithDebInfo"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS RELWITHDEBINFO)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_RELWITHDEBINFO "C;OBJC"
-  IMPORTED_LOCATION_RELWITHDEBINFO "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/RelWithDebInfo/libSDL3.a"
+  IMPORTED_LOCATION_RELWITHDEBINFO "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/RelWithDebInfo/libSDL3.a"
   )
 
 # Make sure the targets which have been exported in some other

@@ -1,0 +1,3 @@
+cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake
+cmake --build build-xcode --config Debug
+./build-xcode/Debug/OpenGLApp
