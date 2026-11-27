@@ -1,0 +1,9 @@
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/OpenGLApp.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/edit_cache.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/rebuild_cache.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/SDL3-static.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/edit_cache.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/rebuild_cache.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad/CMakeFiles/glad.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad/CMakeFiles/edit_cache.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad/CMakeFiles/rebuild_cache.dir

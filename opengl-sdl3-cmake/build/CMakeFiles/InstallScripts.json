@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/cmake_install.cmake",
+		"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/cmake_install.cmake",
+		"/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

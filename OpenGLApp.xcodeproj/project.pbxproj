@@ -1,0 +1,1104 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXFileReference section */
+		000000000000000000000120 /* MyTool */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = MyTool; sourceTree = BUILT_PRODUCTS_DIR; };
+		23048B09307064F6002BEC01 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		23048B0C307064F6002BEC01 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2304B47C30706677002BEC01 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		2304B47F30706677002BEC01 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2304BA5D30706682002BEC01 /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		2304BB3230706685002BEC01 /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		2304BBE930706688002BEC01 /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		2304BE54307066C2002BEC01 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		2304BE57307066C2002BEC01 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2304CA79307066F0002BEC01 /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		2304E550307067D3002BEC01 /* CMAKE_TRY_COMPILE.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CMAKE_TRY_COMPILE.xcodeproj; sourceTree = "<group>"; };
+		2339F33D30706D53006A0DA8 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		2339F34030706D53006A0DA8 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2339F40130706D53006A0DA8 /* SDL3.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL3.xcodeproj; sourceTree = "<group>"; };
+		2339FE7C30706D53006A0DA8 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		2339FE7F30706D53006A0DA8 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2339FEEC30706D53006A0DA8 /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		2339FF3A30706D53006A0DA8 /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		2339FF7230706D53006A0DA8 /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		2339FFAA30706D53006A0DA8 /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		2339FFCA30706D53006A0DA8 /* OpenGLApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = OpenGLApp.xcodeproj; sourceTree = "<group>"; };
+		238B0A433078DCE500CBF4C9 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		238B0A463078DCE500CBF4C9 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		238B0B083078DCE500CBF4C9 /* SDL3.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL3.xcodeproj; sourceTree = "<group>"; };
+		238B15833078DCE500CBF4C9 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		238B15863078DCE500CBF4C9 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		238B15F33078DCE500CBF4C9 /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		238B19413078DCE500CBF4C9 /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		238B19793078DCE500CBF4C9 /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		238B19B13078DCE500CBF4C9 /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		238B19D43078DCE500CBF4C9 /* OpenGLApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = OpenGLApp.xcodeproj; sourceTree = "<group>"; };
+		239301AE3078E4D8001396B8 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		239301B13078E4D8001396B8 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		239302313078E4D8001396B8 /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		239307713078E4D8001396B8 /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		239307A93078E4D8001396B8 /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		239307E13078E4D8001396B8 /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		239307FF3078E4D8001396B8 /* OpenGLApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = OpenGLApp.xcodeproj; sourceTree = "<group>"; };
+		2393F66E3078E4D8001396B8 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		2393F6713078E4D8001396B8 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		2393F7333078E4D8001396B8 /* SDL3.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL3.xcodeproj; sourceTree = "<group>"; };
+		23F3B6ED3070691900BCEEAB /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		23F3B6F03070691900BCEEAB /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		23F3B7B03070691900BCEEAB /* SDL3.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL3.xcodeproj; sourceTree = "<group>"; };
+		23F3C22B3070691900BCEEAB /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		23F3C22E3070691900BCEEAB /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		23F3C29B3070691900BCEEAB /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		23F3C2D43070691900BCEEAB /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		23F3C30C3070691900BCEEAB /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		23F3C3443070691900BCEEAB /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		23F3C3633070691900BCEEAB /* OpenGLApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = OpenGLApp.xcodeproj; sourceTree = "<group>"; };
+		23FA47EE3078E224000130B5 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		23FA47F13078E224000130B5 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		23FA48B33078E224000130B5 /* SDL3.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL3.xcodeproj; sourceTree = "<group>"; };
+		23FA532E3078E224000130B5 /* SDL.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDL.xcodeproj; sourceTree = "<group>"; };
+		23FA53313078E224000130B5 /* SDLTest.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SDLTest.xcodeproj; sourceTree = "<group>"; };
+		23FA539E3078E224000130B5 /* sdl3-populate.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "sdl3-populate.xcodeproj"; sourceTree = "<group>"; };
+		23FA57E63078E224000130B5 /* CompilerIdC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdC.xcodeproj; sourceTree = "<group>"; };
+		23FA581E3078E224000130B5 /* CompilerIdCXX.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdCXX.xcodeproj; sourceTree = "<group>"; };
+		23FA58563078E224000130B5 /* CompilerIdOBJC.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = CompilerIdOBJC.xcodeproj; sourceTree = "<group>"; };
+		23FA58793078E224000130B5 /* OpenGLApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = OpenGLApp.xcodeproj; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		230487E530705DF9002BEC01 /* opengl-sdl3-cmake */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "opengl-sdl3-cmake";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				230487E530705DF9002BEC01 /* opengl-sdl3-cmake */,
+				000000000000000000000020 /* Products */,
+				2304A79A30706677002BEC01 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000120 /* MyTool */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23048B12307064F6002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23048B14307064F6002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304A79A30706677002BEC01 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				23048B0C307064F6002BEC01 /* SDLTest.xcodeproj */,
+				23048B09307064F6002BEC01 /* SDL.xcodeproj */,
+				2304BBE930706688002BEC01 /* sdl3-populate.xcodeproj */,
+				2304BE54307066C2002BEC01 /* SDL.xcodeproj */,
+				2304B47C30706677002BEC01 /* SDL.xcodeproj */,
+				2304BB3230706685002BEC01 /* CompilerIdCXX.xcodeproj */,
+				2304B47F30706677002BEC01 /* SDLTest.xcodeproj */,
+				2304E550307067D3002BEC01 /* CMAKE_TRY_COMPILE.xcodeproj */,
+				2304BA5D30706682002BEC01 /* CompilerIdC.xcodeproj */,
+				2304BE57307066C2002BEC01 /* SDLTest.xcodeproj */,
+				2304CA79307066F0002BEC01 /* CompilerIdOBJC.xcodeproj */,
+				23F3C29B3070691900BCEEAB /* sdl3-populate.xcodeproj */,
+				23F3C22E3070691900BCEEAB /* SDLTest.xcodeproj */,
+				23F3B6ED3070691900BCEEAB /* SDL.xcodeproj */,
+				23F3C30C3070691900BCEEAB /* CompilerIdCXX.xcodeproj */,
+				23F3C3443070691900BCEEAB /* CompilerIdOBJC.xcodeproj */,
+				23F3C3633070691900BCEEAB /* OpenGLApp.xcodeproj */,
+				23F3B7B03070691900BCEEAB /* SDL3.xcodeproj */,
+				23F3B6F03070691900BCEEAB /* SDLTest.xcodeproj */,
+				23F3C2D43070691900BCEEAB /* CompilerIdC.xcodeproj */,
+				23F3C22B3070691900BCEEAB /* SDL.xcodeproj */,
+				2339FEEC30706D53006A0DA8 /* sdl3-populate.xcodeproj */,
+				2339FF7230706D53006A0DA8 /* CompilerIdCXX.xcodeproj */,
+				2339F34030706D53006A0DA8 /* SDLTest.xcodeproj */,
+				2339FE7F30706D53006A0DA8 /* SDLTest.xcodeproj */,
+				2339FE7C30706D53006A0DA8 /* SDL.xcodeproj */,
+				2339FF3A30706D53006A0DA8 /* CompilerIdC.xcodeproj */,
+				2339FFAA30706D53006A0DA8 /* CompilerIdOBJC.xcodeproj */,
+				2339F33D30706D53006A0DA8 /* SDL.xcodeproj */,
+				2339F40130706D53006A0DA8 /* SDL3.xcodeproj */,
+				2339FFCA30706D53006A0DA8 /* OpenGLApp.xcodeproj */,
+				238B15863078DCE500CBF4C9 /* SDLTest.xcodeproj */,
+				238B15833078DCE500CBF4C9 /* SDL.xcodeproj */,
+				238B19793078DCE500CBF4C9 /* CompilerIdCXX.xcodeproj */,
+				238B19413078DCE500CBF4C9 /* CompilerIdC.xcodeproj */,
+				238B0A433078DCE500CBF4C9 /* SDL.xcodeproj */,
+				238B19B13078DCE500CBF4C9 /* CompilerIdOBJC.xcodeproj */,
+				238B15F33078DCE500CBF4C9 /* sdl3-populate.xcodeproj */,
+				238B0B083078DCE500CBF4C9 /* SDL3.xcodeproj */,
+				238B19D43078DCE500CBF4C9 /* OpenGLApp.xcodeproj */,
+				238B0A463078DCE500CBF4C9 /* SDLTest.xcodeproj */,
+				23FA539E3078E224000130B5 /* sdl3-populate.xcodeproj */,
+				23FA53313078E224000130B5 /* SDLTest.xcodeproj */,
+				23FA47F13078E224000130B5 /* SDLTest.xcodeproj */,
+				23FA58793078E224000130B5 /* OpenGLApp.xcodeproj */,
+				23FA57E63078E224000130B5 /* CompilerIdC.xcodeproj */,
+				23FA581E3078E224000130B5 /* CompilerIdCXX.xcodeproj */,
+				23FA58563078E224000130B5 /* CompilerIdOBJC.xcodeproj */,
+				23FA48B33078E224000130B5 /* SDL3.xcodeproj */,
+				23FA47EE3078E224000130B5 /* SDL.xcodeproj */,
+				23FA532E3078E224000130B5 /* SDL.xcodeproj */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		2304B52030706677002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304B52230706677002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304BA6530706682002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304BB3530706685002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304BBEC30706688002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304BE5D307066C2002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304BE5F307066C2002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304CA7B307066F0002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2304E559307067D3002BEC01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFDA30706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFDC30706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFDE30706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFE030706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFE230706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFE430706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFE630706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFE830706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFEA30706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2339FFEC30706D53006A0DA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19E43078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19E63078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19E83078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19EA3078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19EC3078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19EE3078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19F03078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19F23078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19F43078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		238B19F63078DCE500CBF4C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2393080F3078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308113078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308133078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308153078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308173078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308193078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2393081B3078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2393081D3078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2393081F3078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		239308213078E4D8001396B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3733070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3753070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3773070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3793070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C37B3070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C37D3070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C37F3070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3813070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3833070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23F3C3853070691900BCEEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58893078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA588B3078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA588D3078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA588F3078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58913078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58933078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58953078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58973078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA58993078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23FA589B3078E224000130B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000100000000 /* MyTool */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "MyTool" */;
+			buildPhases = (
+				000000000000000120000000 /* Sources */,
+				000000000000000130000000 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				230487E530705DF9002BEC01 /* opengl-sdl3-cmake */,
+			);
+			name = MyTool;
+			productName = Tool;
+			productReference = 000000000000000000000120 /* MyTool */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000100000000 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "OpenGLApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 90;
+			productRefGroup = 000000000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 2304E559307067D3002BEC01 /* Products */;
+					ProjectRef = 2304E550307067D3002BEC01 /* CMAKE_TRY_COMPILE.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19E43078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B19413078DCE500CBF4C9 /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFDE30706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FF3A30706D53006A0DA8 /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C37D3070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C2D43070691900BCEEAB /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58933078E224000130B5 /* Products */;
+					ProjectRef = 23FA57E63078E224000130B5 /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308153078E4D8001396B8 /* Products */;
+					ProjectRef = 239307713078E4D8001396B8 /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304BA6530706682002BEC01 /* Products */;
+					ProjectRef = 2304BA5D30706682002BEC01 /* CompilerIdC.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19EC3078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B19793078DCE500CBF4C9 /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3733070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C30C3070691900BCEEAB /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 2393081D3078E4D8001396B8 /* Products */;
+					ProjectRef = 239307A93078E4D8001396B8 /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA588B3078E224000130B5 /* Products */;
+					ProjectRef = 23FA581E3078E224000130B5 /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFE830706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FF7230706D53006A0DA8 /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304BB3530706685002BEC01 /* Products */;
+					ProjectRef = 2304BB3230706685002BEC01 /* CompilerIdCXX.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFE030706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FFAA30706D53006A0DA8 /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304CA7B307066F0002BEC01 /* Products */;
+					ProjectRef = 2304CA79307066F0002BEC01 /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58893078E224000130B5 /* Products */;
+					ProjectRef = 23FA58563078E224000130B5 /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19E63078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B19B13078DCE500CBF4C9 /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3813070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C3443070691900BCEEAB /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 2393081B3078E4D8001396B8 /* Products */;
+					ProjectRef = 239307E13078E4D8001396B8 /* CompilerIdOBJC.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308133078E4D8001396B8 /* Products */;
+					ProjectRef = 239307FF3078E4D8001396B8 /* OpenGLApp.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58913078E224000130B5 /* Products */;
+					ProjectRef = 23FA58793078E224000130B5 /* OpenGLApp.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFE630706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FFCA30706D53006A0DA8 /* OpenGLApp.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19E83078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B19D43078DCE500CBF4C9 /* OpenGLApp.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3833070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C3633070691900BCEEAB /* OpenGLApp.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308113078E4D8001396B8 /* Products */;
+					ProjectRef = 239301AE3078E4D8001396B8 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19F23078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B15833078DCE500CBF4C9 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308193078E4D8001396B8 /* Products */;
+					ProjectRef = 2393F66E3078E4D8001396B8 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304BE5D307066C2002BEC01 /* Products */;
+					ProjectRef = 2304BE54307066C2002BEC01 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304B52230706677002BEC01 /* Products */;
+					ProjectRef = 2304B47C30706677002BEC01 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3853070691900BCEEAB /* Products */;
+					ProjectRef = 23F3B6ED3070691900BCEEAB /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19F63078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B0A433078DCE500CBF4C9 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFEC30706D53006A0DA8 /* Products */;
+					ProjectRef = 2339F33D30706D53006A0DA8 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3753070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C22B3070691900BCEEAB /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23048B14307064F6002BEC01 /* Products */;
+					ProjectRef = 23048B09307064F6002BEC01 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFDA30706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FE7C30706D53006A0DA8 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58993078E224000130B5 /* Products */;
+					ProjectRef = 23FA47EE3078E224000130B5 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58973078E224000130B5 /* Products */;
+					ProjectRef = 23FA532E3078E224000130B5 /* SDL.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA588D3078E224000130B5 /* Products */;
+					ProjectRef = 23FA539E3078E224000130B5 /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3793070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C29B3070691900BCEEAB /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308213078E4D8001396B8 /* Products */;
+					ProjectRef = 239302313078E4D8001396B8 /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304BBEC30706688002BEC01 /* Products */;
+					ProjectRef = 2304BBE930706688002BEC01 /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFE430706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FEEC30706D53006A0DA8 /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19EA3078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B15F33078DCE500CBF4C9 /* sdl3-populate.xcodeproj */;
+				},
+				{
+					ProductGroup = 2393080F3078E4D8001396B8 /* Products */;
+					ProjectRef = 2393F7333078E4D8001396B8 /* SDL3.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19F03078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B0B083078DCE500CBF4C9 /* SDL3.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA588F3078E224000130B5 /* Products */;
+					ProjectRef = 23FA48B33078E224000130B5 /* SDL3.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C3773070691900BCEEAB /* Products */;
+					ProjectRef = 23F3B7B03070691900BCEEAB /* SDL3.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFDC30706D53006A0DA8 /* Products */;
+					ProjectRef = 2339F40130706D53006A0DA8 /* SDL3.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19EE3078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B15863078DCE500CBF4C9 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFE230706D53006A0DA8 /* Products */;
+					ProjectRef = 2339F34030706D53006A0DA8 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA589B3078E224000130B5 /* Products */;
+					ProjectRef = 23FA53313078E224000130B5 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 23FA58953078E224000130B5 /* Products */;
+					ProjectRef = 23FA47F13078E224000130B5 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 239308173078E4D8001396B8 /* Products */;
+					ProjectRef = 2393F6713078E4D8001396B8 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 2393081F3078E4D8001396B8 /* Products */;
+					ProjectRef = 239301B13078E4D8001396B8 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304BE5F307066C2002BEC01 /* Products */;
+					ProjectRef = 2304BE57307066C2002BEC01 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C37B3070691900BCEEAB /* Products */;
+					ProjectRef = 23F3C22E3070691900BCEEAB /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 2304B52030706677002BEC01 /* Products */;
+					ProjectRef = 2304B47F30706677002BEC01 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 23048B12307064F6002BEC01 /* Products */;
+					ProjectRef = 23048B0C307064F6002BEC01 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 2339FFEA30706D53006A0DA8 /* Products */;
+					ProjectRef = 2339FE7F30706D53006A0DA8 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 238B19F43078DCE500CBF4C9 /* Products */;
+					ProjectRef = 238B0A463078DCE500CBF4C9 /* SDLTest.xcodeproj */;
+				},
+				{
+					ProductGroup = 23F3C37F3070691900BCEEAB /* Products */;
+					ProjectRef = 23F3B6F03070691900BCEEAB /* SDLTest.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				000000000000000100000000 /* MyTool */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000120000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000011000000 /* Debug configuration for PBXProject "OpenGLApp" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.6.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PROJECT_UNIQUE_VALUE = D3JNQBN8;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		000000000000000012000000 /* Release configuration for PBXProject "OpenGLApp" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.6.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PROJECT_UNIQUE_VALUE = D3JNQBN8;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		000000000000000111000000 /* Debug configuration for PBXNativeTarget "MyTool" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/external/glad",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/external/glad/Debug",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Debug",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "$(AVAILABLE_PLATFORMS)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000112000000 /* Release configuration for PBXNativeTarget "MyTool" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/external/glad",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build/_deps/sdl3-build",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/CMakeTmp/SDL_detect_arch",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/external/glad/Debug",
+					"$(PROJECT_DIR)/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/Debug",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "$(AVAILABLE_PLATFORMS)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000010000000 /* Build configuration list for PBXProject "OpenGLApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000011000000 /* Debug configuration for PBXProject "OpenGLApp" */,
+				000000000000000012000000 /* Release configuration for PBXProject "OpenGLApp" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000110000000 /* Build configuration list for PBXNativeTarget "MyTool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000111000000 /* Debug configuration for PBXNativeTarget "MyTool" */,
+				000000000000000112000000 /* Release configuration for PBXNativeTarget "MyTool" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000000 /* Project object */;
+}

@@ -1,0 +1,7 @@
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/OpenGLApp.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/ALL_BUILD.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/CMakeFiles/ZERO_CHECK.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/SDL3-static.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/ALL_BUILD.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-build/CMakeFiles/ZERO_CHECK.dir
+/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/external/glad/CMakeFiles/glad.dir

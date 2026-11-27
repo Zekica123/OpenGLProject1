@@ -1,0 +1,24 @@
+{
+  "OpenGLProject1": {
+    ".vscode/settings.json": [
+      {
+        "date": "2026-11-27T10:22:29.269Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      }
+    ],
+    "opengl-sdl3-cmake/src/std_image.cpp": [
+      {
+        "date": "2026-11-27T10:22:59.707Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 13
+      }
+    ]
+  }
+}
