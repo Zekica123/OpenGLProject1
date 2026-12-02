@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/main.cpp" "CMakeFiles/OpenGLApp.dir/src/main.cpp.o" "gcc" "CMakeFiles/OpenGLApp.dir/src/main.cpp.o.d"
-  "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp" "CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o" "gcc" "CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o.d"
+  "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/main.cpp" "CMakeFiles/OpenGLApp.dir/src/main.cpp.o" "gcc" "CMakeFiles/OpenGLApp.dir/src/main.cpp.o.d"
+  "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp" "CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o" "gcc" "CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

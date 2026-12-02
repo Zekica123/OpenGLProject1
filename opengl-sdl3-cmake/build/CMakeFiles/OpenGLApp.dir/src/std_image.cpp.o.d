@@ -1,7 +1,7 @@
 CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/stb_image.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/stb_image.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/stdio.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \

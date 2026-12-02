@@ -1,6 +1,6 @@
 external/glad/CMakeFiles/glad.dir/src/glad.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/src/glad.c \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/src/glad.c \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stdio.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_stdio.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_bounds.h \
@@ -93,7 +93,7 @@ external/glad/CMakeFiles/glad.dir/src/glad.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_strings.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/secure/_strings.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/secure/_string.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/include/glad/glad.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/include/KHR/khrplatform.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/include/glad/glad.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/include/KHR/khrplatform.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/dlfcn.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/stdbool.h

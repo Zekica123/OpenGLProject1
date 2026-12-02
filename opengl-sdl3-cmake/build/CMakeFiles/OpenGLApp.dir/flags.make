@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/include-revision -I/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include -I/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/include -iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
+CXX_INCLUDES = -I/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-build/include-revision -I/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include -I/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/include -I/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/glm-src -iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
 
 CXX_FLAGSarm64 = -std=c++17 -arch arm64 -Wall -Wextra
 

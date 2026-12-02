@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/include
+C_INCLUDES = -I/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/include
 
 C_FLAGSarm64 =  -arch arm64
 

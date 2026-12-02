@@ -1,8 +1,0 @@
-Target dependency graph (4 targets)
-Target 'OpenGLApp' in project 'OpenGLApp'
-➜ Explicit dependency on target 'SDL3-static' in project 'OpenGLApp'
-➜ Explicit dependency on target 'glad' in project 'OpenGLApp'
-➜ Explicit dependency on target 'ZERO_CHECK' in project 'OpenGLApp'
-Target 'ZERO_CHECK' in project 'OpenGLApp' (no dependencies)
-Target 'glad' in project 'OpenGLApp' (no dependencies)
-Target 'SDL3-static' in project 'OpenGLApp' (no dependencies)

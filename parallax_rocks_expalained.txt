@@ -1,0 +1,65 @@
+================================================================================
+OBJAŠNJENJE: 2D PARALLAX EFEKT S KAMENJEM (rocks_left.png i rocks_right.png)
+================================================================================
+
+1. RAZLIKA: 2D PARALLAX SCROLLING vs. 3D PARALLAX MAPPING
+--------------------------------------------------------------------------------
+Stranica LearnOpenGL "Parallax Mapping" opisuje 3D tehniku osvjetljenja pomoću
+mapa visine (height map) i normala u tangentnom prostoru za simulaciju dubine
+na 3D površinama (npr. cigleni zid).
+Za 2D igru (i točku 4.6 u upute.txt) koristi se 2D Parallax Scrolling: više
+slojeva (svemirska pozadina + lijevo kamenje + desno kamenje) kreće se različitim
+brzinama, čime se stvara dojam dubine i kretanja kroz prostor.
+
+2. PROZIRNOST PNG SLIKA (GL_BLEND i 4-kanalni RGBA)
+--------------------------------------------------------------------------------
+- rocks_left.png (1075x743) je RGBA slika, dok je rocks_right.png (625x350)
+  indeksirana (8-bit colormap) PNG slika.
+- Pozivom stbi_load(..., 4) biblioteka stb_image automatski pretvara obje slike
+  u standardni 4-kanalni GL_RGBA format (crvena, zelena, plava + alfa kanal).
+- Pozivi glEnable(GL_BLEND) i glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA)
+  omogućuju da prozirni dijelovi oko kamenja propuštaju svemirsku pozadinu ispod,
+  umjesto da se iscrtavaju kao crni pravokutnici.
+
+3. KOORDINATE U PIKSELIMA POMOĆU glm::ortho (PROZOR 800x600)
+--------------------------------------------------------------------------------
+Kamenje koristi jedan zajednički jedinični kvadrat [0, 1] x [0, 1] (rockVao),
+čije je ishodište (0, 0) u donjem lijevom kutu slike.
+Ortografska matrica:
+    glm::mat4 ortho = glm::ortho(0.0f, 800.0f, 0.0f, 600.0f, -1.0f, 1.0f);
+preslikava pikselne koordinate (x od 0 do 800, y od 0 do 600) izravno u OpenGL
+NDC prostor [-1, 1], pa ne moramo mijenjati postojeći vertex shader.
+
+Za svaki sloj kamenja računa se transformacijska matrica:
+    model = ortho * translate(x, y, 0) * scale(width, height, 1)
+
+- Lijevo kamenje (rocks_left.png): širina 220px, visina 152px, počinje na
+  lijevom rubu x = 0, y = 300.
+- Desno kamenje (rocks_right.png): širina 200px, visina 112px, postavlja se na
+  desni rub x = 600 (jer 600 + 200 = 800, desni rub prozora; x = -600 bi bilo
+  izvan ekrana ulijevo), y = 600 (gornji rub prozora).
+
+4. KRETANJE PREMA DOLJE, PARALLAX BRZINE I BESKONAČNA PETLJA
+--------------------------------------------------------------------------------
+U svakom frameu Y koordinata se smanjuje pomoću deltaTime:
+    leftRockY  -= leftRockSpeed  * deltaTime;   // npr. 120 px/s (sporiji sloj)
+    rightRockY -= rightRockSpeed * deltaTime;   // npr. 200 px/s (brži sloj)
+
+Različite brzine lijevog i desnog kamenja (u odnosu na pozadinu) stvaraju
+parallax efekt dubine.
+
+Kako bi kamenje prvo POTPUNO napustilo dno ekrana prije ponovnog pojavljivanja:
+- Donji rub slike je na y, a gornji rub na y + height.
+- Slika je cijela izašla ispod donjeg ruba ekrana (y = 0) tek kada vrijedi:
+      y + height < 0   (odnosno:  y < -height)
+- Tada se vraća na gornji rub:
+      y = 600.0f;
+  Budući da je tada donji rub na y = 600 (iznad samog vrha ekrana), kamenje
+  glatko ulazi odozgo u vidno polje i ciklus se beskonačno ponavlja.
+
+5. REDOSLIJED ISCRTAVANJA (PAINTER'S ALGORITHM)
+--------------------------------------------------------------------------------
+U glavnoj petlji nakon glClear crtamo slojeve od najdaljeg prema najbližem:
+1. Svemirska pozadina (space_bkg.jpeg)
+2. Lijevo kamenje (rocks_left.png) i desno kamenje (rocks_right.png)
+3. Svemirski brod (Ship1.bmp) — uvijek na vrhu iznad pozadine i kamenja.

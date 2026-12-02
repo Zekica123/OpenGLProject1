@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake
+CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build
+CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -113,7 +113,7 @@ preinstall/fast:
 
 # clear depends
 depend:
-	$(CMAKE_COMMAND) -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
@@ -142,6 +142,19 @@ SDL3-static: cmake_check_build_system
 SDL3-static/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/sdl3-build/CMakeFiles/SDL3-static.dir/build.make _deps/sdl3-build/CMakeFiles/SDL3-static.dir/build
 .PHONY : SDL3-static/fast
+
+#=============================================================================
+# Target rules for targets named glm
+
+# Build rule for target.
+glm: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 glm
+.PHONY : glm
+
+# fast build rule for target.
+glm/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/glm-build/glm/CMakeFiles/glm.dir/build.make _deps/glm-build/glm/CMakeFiles/glm.dir/build
+.PHONY : glm/fast
 
 #=============================================================================
 # Target rules for targets named glad
@@ -215,6 +228,7 @@ help:
 	@echo "... OpenGLApp"
 	@echo "... SDL3-static"
 	@echo "... glad"
+	@echo "... glm"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
@@ -232,7 +246,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

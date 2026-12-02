@@ -32,6 +32,16 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(SDL3)
 
+# GLM - mathematics library for OpenGL transformations
+FetchContent_Declare(
+    glm
+    GIT_REPOSITORY https://github.com/g-truc/glm.git
+    GIT_TAG 1.0.1
+    GIT_SHALLOW TRUE
+)
+
+FetchContent_MakeAvailable(glm)
+
 # GLAD -- OpenGL 3.3 core function loader (pre-generated, lives in external/)
 add_subdirectory(external/glad)
 
@@ -52,6 +62,7 @@ target_link_libraries(${PROJECT_NAME}
         SDL3::SDL3
         glad
         OpenGL::GL
+	glm::glm
 )
 
 # Warnings

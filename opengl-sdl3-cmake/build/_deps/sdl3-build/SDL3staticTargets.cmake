@@ -63,7 +63,7 @@ set_target_properties(SDL3::SDL3-static PROPERTIES
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS NOCONFIG)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_NOCONFIG "C;OBJC"
-  IMPORTED_LOCATION_NOCONFIG "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/libSDL3.a"
+  IMPORTED_LOCATION_NOCONFIG "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-build/libSDL3.a"
   )
 
 # Make sure the targets which have been exported in some other

@@ -1,18 +1,18 @@
 _deps/sdl3-build/CMakeFiles/SDL3-static.dir/src/gpu/vulkan/SDL_gpu_vulkan.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/SDL3-static.dir/cmake_pch.h.c \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/SDL3-static.dir/cmake_pch.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_internal.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-build/include-config-/build_config/SDL_build_config.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_platform_defines.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/SDL3-static.dir/cmake_pch.h.c \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-build/CMakeFiles/SDL3-static.dir/cmake_pch.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_internal.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-build/include-config-/build_config/SDL_build_config.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_platform_defines.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/dynapi/SDL_dynapi.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/dynapi/SDL_dynapi_overrides.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/dynapi/SDL_dynapi.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/dynapi/SDL_dynapi_overrides.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/types.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/appleapiopts.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h \
@@ -176,92 +176,92 @@ _deps/sdl3-build/CMakeFiles/SDL3-static.dir/src/gpu/vulkan/SDL_gpu_vulkan.c.o: \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/__float_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/__float_float.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/__float_infinity_nan.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_stdinc.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_stdinc.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/stdbool.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_begin_code.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_close_code.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_assert.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_asyncio.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_atomic.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_audio.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_endian.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_error.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_mutex.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_thread.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_properties.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_iostream.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_bits.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_blendmode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_camera.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_pixels.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_surface.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_rect.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_clipboard.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_cpuinfo.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_dialog.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_video.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_dlopennote.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_events.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_gamepad.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_guid.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_joystick.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_power.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_sensor.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_keyboard.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_keycode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_scancode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_mouse.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_pen.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_touch.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_filesystem.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_gpu.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_haptic.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_hidapi.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_hints.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_init.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_loadso.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_locale.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_log.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_messagebox.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_metal.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_misc.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_platform.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_process.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_render.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_storage.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_system.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_time.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_timer.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_tray.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_version.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_oldnames.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_intrin.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_begin_code.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_close_code.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_assert.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_asyncio.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_atomic.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_audio.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_endian.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_error.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_mutex.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_thread.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_properties.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_iostream.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_bits.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_blendmode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_camera.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_pixels.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_surface.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_rect.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_clipboard.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_cpuinfo.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_dialog.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_video.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_dlopennote.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_events.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_gamepad.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_guid.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_joystick.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_power.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_sensor.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_keyboard.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_keycode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_scancode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_mouse.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_pen.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_touch.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_filesystem.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_gpu.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_haptic.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_hidapi.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_hints.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_init.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_loadso.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_locale.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_log.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_messagebox.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_metal.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_misc.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_platform.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_process.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_render.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_storage.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_system.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_time.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_timer.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_tray.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_version.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_oldnames.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_intrin.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/arm_neon.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/arm_bf16.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/arm_vector_types.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_main.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_utils_c.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_hashtable.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/SDL_gpu_vulkan.c \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vk_platform.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_main.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_utils_c.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/SDL_hashtable.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/SDL_gpu_vulkan.c \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vk_platform.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stddef.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_core.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codecs_common.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_encode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_encode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_decode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_decode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std_decode.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_beta.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_vulkan.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../SDL_sysgpu.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_sysvideo.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_surface_c.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_blit.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../events/SDL_windowevents_c.h \
-  /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/SDL_gpu_vulkan_vkfuncs.h
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_core.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codecs_common.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_encode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_encode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_decode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_decode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std_decode.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_beta.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/include/SDL3/SDL_vulkan.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../SDL_sysgpu.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_sysvideo.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_surface_c.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../video/SDL_blit.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/../../events/SDL_windowevents_c.h \
+  /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/_deps/sdl3-src/src/gpu/vulkan/SDL_gpu_vulkan_vkfuncs.h

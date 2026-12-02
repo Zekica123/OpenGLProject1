@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'ALL_BUILD' in project 'sdl3-populate'
+➜ Explicit dependency on target 'sdl3-populate' in project 'sdl3-populate'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'sdl3-populate'
+Target 'sdl3-populate' in project 'sdl3-populate'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'sdl3-populate'
+Target 'ZERO_CHECK' in project 'sdl3-populate' (no dependencies)

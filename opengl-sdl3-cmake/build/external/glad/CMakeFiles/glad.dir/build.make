@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake
+CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build
+CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build
 
 # Include any dependencies generated for this target.
 include external/glad/CMakeFiles/glad.dir/depend.make
@@ -73,18 +73,18 @@ external/glad/CMakeFiles/glad.dir/codegen:
 .PHONY : external/glad/CMakeFiles/glad.dir/codegen
 
 external/glad/CMakeFiles/glad.dir/src/glad.c.o: external/glad/CMakeFiles/glad.dir/flags.make
-external/glad/CMakeFiles/glad.dir/src/glad.c.o: /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/src/glad.c
+external/glad/CMakeFiles/glad.dir/src/glad.c.o: /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/src/glad.c
 external/glad/CMakeFiles/glad.dir/src/glad.c.o: external/glad/CMakeFiles/glad.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object external/glad/CMakeFiles/glad.dir/src/glad.c.o"
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT external/glad/CMakeFiles/glad.dir/src/glad.c.o -MF CMakeFiles/glad.dir/src/glad.c.o.d -o CMakeFiles/glad.dir/src/glad.c.o -c /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/src/glad.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object external/glad/CMakeFiles/glad.dir/src/glad.c.o"
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT external/glad/CMakeFiles/glad.dir/src/glad.c.o -MF CMakeFiles/glad.dir/src/glad.c.o.d -o CMakeFiles/glad.dir/src/glad.c.o -c /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/src/glad.c
 
 external/glad/CMakeFiles/glad.dir/src/glad.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glad.dir/src/glad.c.i"
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/src/glad.c > CMakeFiles/glad.dir/src/glad.c.i
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/src/glad.c > CMakeFiles/glad.dir/src/glad.c.i
 
 external/glad/CMakeFiles/glad.dir/src/glad.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glad.dir/src/glad.c.s"
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad/src/glad.c -o CMakeFiles/glad.dir/src/glad.c.s
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad/src/glad.c -o CMakeFiles/glad.dir/src/glad.c.s
 
 # Object files for target glad
 glad_OBJECTS = \
@@ -96,19 +96,19 @@ glad_EXTERNAL_OBJECTS =
 external/glad/libglad.a: external/glad/CMakeFiles/glad.dir/src/glad.c.o
 external/glad/libglad.a: external/glad/CMakeFiles/glad.dir/build.make
 external/glad/libglad.a: external/glad/CMakeFiles/glad.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libglad.a"
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -P CMakeFiles/glad.dir/cmake_clean_target.cmake
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/glad.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libglad.a"
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -P CMakeFiles/glad.dir/cmake_clean_target.cmake
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/glad.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 external/glad/CMakeFiles/glad.dir/build: external/glad/libglad.a
 .PHONY : external/glad/CMakeFiles/glad.dir/build
 
 external/glad/CMakeFiles/glad.dir/clean:
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -P CMakeFiles/glad.dir/cmake_clean.cmake
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad && $(CMAKE_COMMAND) -P CMakeFiles/glad.dir/cmake_clean.cmake
 .PHONY : external/glad/CMakeFiles/glad.dir/clean
 
 external/glad/CMakeFiles/glad.dir/depend:
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/external/glad/CMakeFiles/glad.dir/DependInfo.cmake "--color=$(COLOR)" glad
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/external/glad/CMakeFiles/glad.dir/DependInfo.cmake "--color=$(COLOR)" glad
 .PHONY : external/glad/CMakeFiles/glad.dir/depend
 

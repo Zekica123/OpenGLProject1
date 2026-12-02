@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake
+CMAKE_SOURCE_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build
+CMAKE_BINARY_DIR = /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/OpenGLApp.dir/depend.make
@@ -73,32 +73,32 @@ CMakeFiles/OpenGLApp.dir/codegen:
 .PHONY : CMakeFiles/OpenGLApp.dir/codegen
 
 CMakeFiles/OpenGLApp.dir/src/main.cpp.o: CMakeFiles/OpenGLApp.dir/flags.make
-CMakeFiles/OpenGLApp.dir/src/main.cpp.o: /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/main.cpp
+CMakeFiles/OpenGLApp.dir/src/main.cpp.o: /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/main.cpp
 CMakeFiles/OpenGLApp.dir/src/main.cpp.o: CMakeFiles/OpenGLApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/OpenGLApp.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLApp.dir/src/main.cpp.o -MF CMakeFiles/OpenGLApp.dir/src/main.cpp.o.d -o CMakeFiles/OpenGLApp.dir/src/main.cpp.o -c /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/OpenGLApp.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLApp.dir/src/main.cpp.o -MF CMakeFiles/OpenGLApp.dir/src/main.cpp.o.d -o CMakeFiles/OpenGLApp.dir/src/main.cpp.o -c /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/main.cpp
 
 CMakeFiles/OpenGLApp.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OpenGLApp.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/main.cpp > CMakeFiles/OpenGLApp.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/main.cpp > CMakeFiles/OpenGLApp.dir/src/main.cpp.i
 
 CMakeFiles/OpenGLApp.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLApp.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/main.cpp -o CMakeFiles/OpenGLApp.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/main.cpp -o CMakeFiles/OpenGLApp.dir/src/main.cpp.s
 
 CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o: CMakeFiles/OpenGLApp.dir/flags.make
-CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o: /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp
+CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o: /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp
 CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o: CMakeFiles/OpenGLApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o -MF CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o.d -o CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o -c /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o -MF CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o.d -o CMakeFiles/OpenGLApp.dir/src/std_image.cpp.o -c /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp
 
 CMakeFiles/OpenGLApp.dir/src/std_image.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OpenGLApp.dir/src/std_image.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp > CMakeFiles/OpenGLApp.dir/src/std_image.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp > CMakeFiles/OpenGLApp.dir/src/std_image.cpp.i
 
 CMakeFiles/OpenGLApp.dir/src/std_image.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLApp.dir/src/std_image.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/src/std_image.cpp -o CMakeFiles/OpenGLApp.dir/src/std_image.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/src/std_image.cpp -o CMakeFiles/OpenGLApp.dir/src/std_image.cpp.s
 
 # Object files for target OpenGLApp
 OpenGLApp_OBJECTS = \
@@ -114,8 +114,9 @@ OpenGLApp: CMakeFiles/OpenGLApp.dir/build.make
 OpenGLApp: _deps/sdl3-build/libSDL3.a
 OpenGLApp: external/glad/libglad.a
 OpenGLApp: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework
+OpenGLApp: _deps/glm-build/glm/libglm.a
 OpenGLApp: CMakeFiles/OpenGLApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable OpenGLApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable OpenGLApp"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/OpenGLApp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -127,6 +128,6 @@ CMakeFiles/OpenGLApp.dir/clean:
 .PHONY : CMakeFiles/OpenGLApp.dir/clean
 
 CMakeFiles/OpenGLApp.dir/depend:
-	cd /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build/CMakeFiles/OpenGLApp.dir/DependInfo.cmake "--color=$(COLOR)" OpenGLApp
+	cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build/CMakeFiles/OpenGLApp.dir/DependInfo.cmake "--color=$(COLOR)" OpenGLApp
 .PHONY : CMakeFiles/OpenGLApp.dir/depend
 

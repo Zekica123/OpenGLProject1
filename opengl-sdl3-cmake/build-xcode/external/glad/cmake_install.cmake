@@ -1,4 +1,4 @@
-# Install script for directory: /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/external/glad
+# Install script for directory: /Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/external/glad
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -37,11 +37,11 @@ if(NOT DEFINED CMAKE_OBJDUMP)
   set(CMAKE_OBJDUMP "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/objdump")
 endif()
 
-set(CMAKE_BINARY_DIR "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode")
+set(CMAKE_BINARY_DIR "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode")
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake/build-xcode/external/glad/install_local_manifest.txt"
+  file(WRITE "/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/external/glad/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
