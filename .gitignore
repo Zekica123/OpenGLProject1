@@ -1,0 +1,15 @@
+# CMake build directories
+opengl-sdl3-cmake/build/
+opengl-sdl3-cmake/build-xcode/
+opengl-sdl3-cmake/build-vs/
+build/
+build-xcode/
+build-vs/
+CMakeUserPresets.json
+
+# vcpkg installed packages
+vcpkg_installed/
+
+# macOS & IDE metadata
+.DS_Store
+xcuserdata/

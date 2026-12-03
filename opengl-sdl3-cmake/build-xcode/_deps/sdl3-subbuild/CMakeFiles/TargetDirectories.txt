@@ -1,3 +1,0 @@
-/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/sdl3-populate.dir
-/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ALL_BUILD.dir
-/Users/mihaelzec/Documents/OpenGLApp/opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeFiles/ZERO_CHECK.dir
