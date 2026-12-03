@@ -492,6 +492,54 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 43
+      },
+      {
+        "date": "2026-12-03T16:08:46.862Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T16:09:58.265Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 71
+      },
+      {
+        "date": "2026-12-03T16:11:51.276Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T16:12:38.483Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 47
+      },
+      {
+        "date": "2026-12-03T16:13:24.606Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 46
+      },
+      {
+        "date": "2026-12-03T16:16:16.894Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 172
       }
     ],
     "opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeScripts/ReRunCMake.make.git": [
