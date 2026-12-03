@@ -1,0 +1,30 @@
+{
+  "src": {
+    "main.cpp.git": [
+      {
+        "date": "2026-12-03T20:24:46.113Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 7
+      },
+      {
+        "date": "2026-12-03T20:25:46.881Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 61
+      },
+      {
+        "date": "2026-12-03T20:44:34.151Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 1127
+      }
+    ]
+  }
+}

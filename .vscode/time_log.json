@@ -540,6 +540,54 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 172
+      },
+      {
+        "date": "2026-12-03T16:20:01.458Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 31
+      },
+      {
+        "date": "2026-12-03T20:45:21.339Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 37
+      },
+      {
+        "date": "2026-12-03T20:45:53.028Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 32
+      },
+      {
+        "date": "2026-12-03T20:47:31.211Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 98
+      },
+      {
+        "date": "2026-12-03T21:34:02.005Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2791
+      },
+      {
+        "date": "2026-12-03T21:35:13.640Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 72
       }
     ],
     "opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeScripts/ReRunCMake.make.git": [
@@ -1698,6 +1746,68 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 0
+      }
+    ],
+    "README.md.git": [
+      {
+        "date": "2026-12-03T21:35:39.907Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      }
+    ],
+    ".gitignore": [
+      {
+        "date": "2026-12-03T21:37:44.023Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 43
+      },
+      {
+        "date": "2026-12-03T21:37:49.088Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T21:38:09.561Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 20
+      },
+      {
+        "date": "2026-12-03T21:41:55.066Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 4
+      }
+    ],
+    ".gitignore.git": [
+      {
+        "date": "2026-12-03T21:39:58.982Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 29
+      },
+      {
+        "date": "2026-12-03T21:40:25.763Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 27
       }
     ]
   }
