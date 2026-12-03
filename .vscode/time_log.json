@@ -1756,6 +1756,70 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T21:44:29.551Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 80
+      },
+      {
+        "date": "2026-12-03T21:45:33.422Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 35
+      },
+      {
+        "date": "2026-12-03T21:46:31.566Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 58
+      },
+      {
+        "date": "2026-12-03T21:47:31.606Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 60
+      },
+      {
+        "date": "2026-12-03T21:48:00.835Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 29
+      },
+      {
+        "date": "2026-12-03T21:50:42.097Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 161
+      },
+      {
+        "date": "2026-12-03T21:52:29.841Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 108
+      },
+      {
+        "date": "2026-12-03T21:52:42.993Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 13
       }
     ],
     ".gitignore": [
@@ -1790,6 +1854,14 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 4
+      },
+      {
+        "date": "2026-12-03T21:42:15.578Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 21
       }
     ],
     ".gitignore.git": [

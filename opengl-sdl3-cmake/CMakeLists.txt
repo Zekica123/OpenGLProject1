@@ -89,3 +89,10 @@ endif()
 if(TARGET SDL_uclibc)
     set_target_properties(SDL_uclibc PROPERTIES FOLDER "external")
 endif()
+
+# Convenience target: build and run from the source tree with a single command
+add_custom_target(run
+    COMMAND $<TARGET_FILE:${PROJECT_NAME}>
+    DEPENDS ${PROJECT_NAME}
+    WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+)

@@ -1339,6 +1339,7 @@ int main()
         leftRockY -= leftRockSpeed * deltaTime;
         if (leftRockY < -leftRockH) { 
             leftRockY = 600.0f;       
+        }
 
         rightRockY -= rightRockSpeed * deltaTime;
         if (rightRockY < -rightRockH) { 

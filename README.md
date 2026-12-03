@@ -1,6 +1,10 @@
-TERMINAL COMMANDS TO RUN THE PROJECT:
+## First time running:
 ------------------------------------------------------------------------
-cd /Users/mihaelzec/Documents/OpenGLProject1/opengl-sdl3-cmake
-cmake --build build -j8
-./build/OpenGLApp
+cd opengl-sdl3-cmake
+cmake -B build && cmake --build build --parallel --target run
+------------------------------------------------------------------------
+## Multiple runs (after the initial configuration):
+------------------------------------------------------------------------
+cd opengl-sdl3-cmake
+cmake --build build --parallel --target run
 ------------------------------------------------------------------------
