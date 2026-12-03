@@ -1,0 +1,76 @@
+MISSILE (missile.bmp) - AUTOMATIC SHOOTING, VERTICAL MOVEMENT & COLOR CHANGES
+
+1. TEXTURE LOADING (missile.bmp)
+- assets/missile.bmp is a 32x48 RGB BMP image containing missile graphics.
+- It is loaded using stb_image and uploaded to OpenGL as a GL_RGB texture.
+- GL_NEAREST filtering is used to preserve the pixel-art appearance.
+- The missile texture is stored in missileTexture.
+- The fragment shader removes magenta background pixels using the existing
+  discard condition.
+
+2. MISSILE DATA STRUCTURE
+- Each missile is represented using a Missile structure containing:
+      float x;
+      float y;
+      float speed;
+      float age;
+      int color;
+- Multiple missiles are stored in a std::vector<Missile>.
+- This allows the program to create and render multiple missiles independently.
+
+3. AUTOMATIC MISSILE SHOOTING
+- Missiles are fired automatically every 5 seconds.
+- No keyboard input is required to shoot.
+- missileTimer increases using deltaTime:
+      missileTimer += deltaTime;
+- When missileTimer reaches missileFireRate (5.0 seconds), a new missile
+  is created.
+- The missile starts at the spaceship's current position:
+      newMissile.x = positionX - missileW / 2.0f;
+      newMissile.y = positionY + 0.105f;
+- The new missile is added to the missiles vector using push_back().
+- The timer is reset after firing.
+
+4. VERTICAL MOVEMENT & COLOR CHANGES
+- Each missile moves vertically upwards:
+      missile.y += missile.speed * deltaTime;
+- Its age increases every frame:
+      missile.age += deltaTime;
+- The missile changes color based on its age:
+      missile.color = min((int)(missile.age / 1.5f), 2);
+- Three color states are used:
+      0 = BLUE
+      1 = GREEN
+      2 = RED
+- The color changes every 1.5 seconds, and the missile remains red after
+  reaching the final color state.
+
+5. SPRITE SELECTION & UV COORDINATES
+- The missile graphics are selected from the missile.bmp texture.
+- An if / else if / else condition selects the UV coordinates for each color.
+- Four UV boundaries are calculated:
+      x0, x1 = horizontal texture boundaries;
+      y0, y1 = vertical texture boundaries.
+- The UV coordinates of the missile quad are updated according to the
+  selected color.
+- glBufferSubData() uploads the updated vertex data to the GPU.
+
+6. TRANSFORMATION & RENDERING
+- Every missile has its own model matrix.
+- The matrix applies translation and scaling:
+      missileModel = translate(missile.x, missile.y, 0)
+                   * scale(missileW, missileH, 1)
+- Each missile is rendered separately inside a loop through the missiles vector.
+- The missile texture is bound before drawing.
+
+7. REMOVING MISSILES
+- Missiles are removed when they leave the upper screen boundary.
+- std::remove_if() checks whether:
+      missile.y > 1.05f
+- The erase() function removes missiles that are no longer visible.
+
+8. CLEANUP
+- At program exit, the missile texture, VAO, VBO and EBO are deleted using:
+      glDeleteTextures()
+      glDeleteVertexArrays()
+      glDeleteBuffers()
