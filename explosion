@@ -1,0 +1,87 @@
+EXPLOSION - RANDOM SPAWNING & SPRITE-SHEET ANIMATION
+
+1. TEXTURE LOADING (explode64.bmp)
+- assets/explode64.bmp is a 320x128 RGB BMP sprite sheet.
+- The sprite sheet is arranged as a 5x2 grid:
+      5 columns
+      2 rows
+      10 animation frames
+- Each frame represents one stage of the explosion animation.
+- It is loaded using stb_image and uploaded to OpenGL as a GL_RGB texture.
+- GL_NEAREST filtering is used to preserve the original pixel-art appearance.
+- The texture is stored in explosionTexture.
+- The fragment shader removes magenta background pixels using the existing
+  discard condition.
+
+2. EXPLOSION DATA STRUCTURE
+--------------------------------------------------------------------------------
+- Each explosion is represented using an Explosion structure containing:
+      float x;
+      float y;
+      int frame;
+      float timer;
+      bool active;
+- The active variable determines whether the explosion should currently
+  be rendered.
+- The frame variable stores the current animation frame.
+- The timer controls the animation speed.
+
+3. RANDOM EXPLOSION SPAWNING
+- Explosions appear at random positions on the 800x600 screen.
+- explosionSpawnTimer increases using deltaTime:
+      explosionSpawnTimer += deltaTime;
+- A new explosion is created when:
+      !explosion.active && explosionSpawnTimer >= explosionSpawnRate
+- Its random position is calculated using:
+      explosion.x = (float)(rand() % 650 + 50);
+      explosion.y = (float)(rand() % 450 + 50);
+- This keeps the explosion within the visible screen area.
+- The animation starts from frame 0.
+- The explosion becomes active and the spawn timer resets.
+- Only one explosion can be active at a time in the current implementation.
+
+4. SPRITE-SHEET ANIMATION (5x2 GRID)
+- The explosion contains 10 animation frames.
+- The animation advances every 0.08 seconds:
+      explosionFrameDuration = 0.08f;
+- The current frame is increased using:
+      explosion.frame++;
+- The frame index is converted into a column and row:
+      col = explosion.frame % 5;
+      row = explosion.frame / 5;
+- UV coordinates are calculated using:
+      x0 = col / 5.0f;
+      x1 = (col + 1) / 5.0f;
+      y0 = row / 2.0f;
+      y1 = (row + 1) / 2.0f;
+- The UV coordinates select one frame from the spritesheet.
+- Updated vertex data is uploaded using glBufferSubData().
+
+5. ANIMATION COMPLETION
+- When the animation reaches frame 10:
+      explosion.active = false;
+- The explosion disappears from the screen.
+- The spawn timer can then create another explosion after the configured
+  spawn interval.
+
+6. TRANSFORMATION & RENDERING
+- The explosion uses its own quad stored in:
+      explosionVao
+      explosionVbo
+      explosionEbo
+- Its model matrix combines orthographic projection, translation and scaling:
+      explosionModel =
+          ortho
+          * translate(explosion.x, explosion.y, 0)
+          * scale(explosionW, explosionH, 1)
+- The explosion is rendered only when explosion.active is true.
+- Its texture is bound before drawing:
+      glBindTexture(GL_TEXTURE_2D, explosionTexture);
+- The selected animation frame is rendered using glDrawElements().
+
+7. CLEANUP
+
+- At program exit, the explosion texture, VAO, VBO and EBO are deleted using:
+      glDeleteTextures()
+      glDeleteVertexArrays()
+      glDeleteBuffers()
