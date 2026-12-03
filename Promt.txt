@@ -1,5 +1,0 @@
-Sad zelim napraviti da 1. [objasnit ideju], 2. [link datoteke]
-Upute: 
-1. Komentare piši na engleskom, 
-2. Ukratko objašnjenje koda napisi na engleskom u [ime .txt datoteke],
-3. Napiši upute kako i gdje koji kod postaviti s objašnjenjem. 

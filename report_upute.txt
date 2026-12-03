@@ -1,5 +1,0 @@
-Together with the project, there must be one report in PDF format, with one section for each course:
-
-Rendering Pipeline (CG): description of the rendering pipeline, the shaders, how textures and sprite-sheet frames are handled and the transformation matrices used
-All references (books, websites, etc.) on which the implementation was based
-Explicitly, the objectives achieved and not achieved

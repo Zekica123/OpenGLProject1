@@ -316,6 +316,182 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 56
+      },
+      {
+        "date": "2026-12-02T15:00:58.847Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 152
+      },
+      {
+        "date": "2026-12-03T10:49:25.033Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T10:49:32.110Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 7
+      },
+      {
+        "date": "2026-12-03T10:55:40.973Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 369
+      },
+      {
+        "date": "2026-12-03T11:06:24.681Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 41
+      },
+      {
+        "date": "2026-12-03T11:06:29.775Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T11:07:02.532Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 33
+      },
+      {
+        "date": "2026-12-03T11:07:04.898Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T13:01:50.490Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 4
+      },
+      {
+        "date": "2026-12-03T13:02:22.268Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 32
+      },
+      {
+        "date": "2026-12-03T13:03:05.951Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 9
+      },
+      {
+        "date": "2026-12-03T13:03:55.741Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 50
+      },
+      {
+        "date": "2026-12-03T13:24:12.606Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T13:24:15.487Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T13:41:14.691Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 4
+      },
+      {
+        "date": "2026-12-03T15:45:41.216Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 1032
+      },
+      {
+        "date": "2026-12-03T15:51:01.661Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 320
+      },
+      {
+        "date": "2026-12-03T15:51:48.717Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 47
+      },
+      {
+        "date": "2026-12-03T15:56:50.634Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 302
+      },
+      {
+        "date": "2026-12-03T16:05:44.903Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T16:06:49.617Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 65
+      },
+      {
+        "date": "2026-12-03T16:07:32.509Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 43
       }
     ],
     "opengl-sdl3-cmake/build-xcode/_deps/sdl3-subbuild/CMakeScripts/ReRunCMake.make.git": [
@@ -546,6 +722,62 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T15:17:16.179Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 7
+      },
+      {
+        "date": "2026-12-03T15:17:53.084Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 37
+      },
+      {
+        "date": "2026-12-03T15:18:05.688Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 13
+      },
+      {
+        "date": "2026-12-03T15:20:17.670Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 8
+      },
+      {
+        "date": "2026-12-03T15:21:19.409Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 62
+      },
+      {
+        "date": "2026-12-03T15:22:20.058Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 6
+      },
+      {
+        "date": "2026-12-03T16:05:11.640Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 1
       }
     ],
     "opengl-sdl3-cmake/build-xcode/build/XCBuildData/d54eea0038fd82254e6831f1ae78afde.xcbuilddata/attachments/d41d8cd98f00b204e9800998ecf8427e": [
@@ -598,6 +830,14 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 253
+      },
+      {
+        "date": "2026-12-03T11:09:02.982Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 6
       }
     ],
     "opengl-sdl3-cmake/external/glad/include/glad/glad.h": [
@@ -640,6 +880,14 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 88
+      },
+      {
+        "date": "2026-12-03T15:23:33.159Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
       }
     ],
     "opengl-sdl3-cmake/build/_deps/glm-src/glm/fwd.hpp": [
@@ -752,6 +1000,656 @@
           "email": "mihaelzec10@gmail.com"
         },
         "timeSpent": 67
+      }
+    ],
+    "bkg_explained.git": [
+      {
+        "date": "2026-12-03T11:03:47.721Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 22
+      },
+      {
+        "date": "2026-12-03T11:04:35.537Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 48
+      },
+      {
+        "date": "2026-12-03T11:05:07.452Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 32
+      },
+      {
+        "date": "2026-12-03T11:09:43.581Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 14
+      },
+      {
+        "date": "2026-12-03T11:10:40.294Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 57
+      },
+      {
+        "date": "2026-12-03T11:12:26.724Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 106
+      },
+      {
+        "date": "2026-12-03T11:13:34.076Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 67
+      },
+      {
+        "date": "2026-12-03T12:00:35.574Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 12
+      },
+      {
+        "date": "2026-12-03T12:01:17.638Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 42
+      },
+      {
+        "date": "2026-12-03T12:11:54.930Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 637
+      },
+      {
+        "date": "2026-12-03T12:12:07.298Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 12
+      },
+      {
+        "date": "2026-12-03T12:12:13.310Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 6
+      },
+      {
+        "date": "2026-12-03T12:13:16.650Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 63
+      },
+      {
+        "date": "2026-12-03T12:14:58.705Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 102
+      },
+      {
+        "date": "2026-12-03T12:15:17.456Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 19
+      },
+      {
+        "date": "2026-12-03T12:16:19.764Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 62
+      },
+      {
+        "date": "2026-12-03T12:17:46.281Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 87
+      },
+      {
+        "date": "2026-12-03T12:18:21.300Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 35
+      },
+      {
+        "date": "2026-12-03T12:37:29.235Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 21
+      },
+      {
+        "date": "2026-12-03T12:37:59.991Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 31
+      },
+      {
+        "date": "2026-12-03T12:38:33.855Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 34
+      },
+      {
+        "date": "2026-12-03T12:38:46.976Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 13
+      },
+      {
+        "date": "2026-12-03T12:41:49.633Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 183
+      },
+      {
+        "date": "2026-12-03T12:43:02.344Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 73
+      },
+      {
+        "date": "2026-12-03T12:44:10.534Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 68
+      },
+      {
+        "date": "2026-12-03T12:45:11.953Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 61
+      },
+      {
+        "date": "2026-12-03T12:45:15.449Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T12:45:56.258Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 41
+      },
+      {
+        "date": "2026-12-03T12:46:12.072Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 16
+      },
+      {
+        "date": "2026-12-03T12:46:26.704Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 15
+      },
+      {
+        "date": "2026-12-03T12:46:40.711Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 14
+      },
+      {
+        "date": "2026-12-03T12:47:21.865Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 41
+      },
+      {
+        "date": "2026-12-03T13:43:43.868Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      }
+    ],
+    "project1.txt": [
+      {
+        "date": "2026-12-03T11:07:11.315Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T11:07:31.790Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 20
+      },
+      {
+        "date": "2026-12-03T11:07:33.645Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T11:07:44.387Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 11
+      },
+      {
+        "date": "2026-12-03T11:08:33.111Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 49
+      },
+      {
+        "date": "2026-12-03T11:08:34.435Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 1
+      },
+      {
+        "date": "2026-12-03T12:00:18.037Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T12:18:50.787Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T12:19:54.983Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 64
+      },
+      {
+        "date": "2026-12-03T12:35:16.304Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 921
+      }
+    ],
+    "OpenGL.html": [
+      {
+        "date": "2026-12-03T12:36:11.014Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 51
+      },
+      {
+        "date": "2026-12-03T12:36:54.547Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 44
+      }
+    ],
+    "parallax_rocks_expalained.txt.git": [
+      {
+        "date": "2026-12-03T12:51:19.895Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 6
+      },
+      {
+        "date": "2026-12-03T12:52:20.280Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 60
+      },
+      {
+        "date": "2026-12-03T12:53:46.217Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 86
+      },
+      {
+        "date": "2026-12-03T12:54:15.871Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 30
+      },
+      {
+        "date": "2026-12-03T12:54:20.286Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 4
+      },
+      {
+        "date": "2026-12-03T12:54:22.558Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      },
+      {
+        "date": "2026-12-03T12:54:27.480Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T12:54:40.546Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 13
+      },
+      {
+        "date": "2026-12-03T12:55:15.450Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 35
+      },
+      {
+        "date": "2026-12-03T12:56:07.402Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 52
+      },
+      {
+        "date": "2026-12-03T12:56:30.978Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 24
+      },
+      {
+        "date": "2026-12-03T12:57:27.776Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 57
+      },
+      {
+        "date": "2026-12-03T12:58:41.214Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 73
+      },
+      {
+        "date": "2026-12-03T12:58:44.507Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-12-03T12:59:05.214Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 21
+      },
+      {
+        "date": "2026-12-03T12:59:24.794Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 20
+      },
+      {
+        "date": "2026-12-03T13:00:33.188Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 68
+      },
+      {
+        "date": "2026-12-03T13:01:10.287Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 37
+      },
+      {
+        "date": "2026-12-03T13:01:40.063Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 30
+      }
+    ],
+    "loner_exp.txt.git": [
+      {
+        "date": "2026-12-03T13:24:01.123Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 68
+      },
+      {
+        "date": "2026-12-03T13:25:11.168Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 4
+      },
+      {
+        "date": "2026-12-03T13:25:29.477Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 18
+      },
+      {
+        "date": "2026-12-03T13:26:19.516Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 50
+      },
+      {
+        "date": "2026-12-03T13:33:08.617Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 409
+      }
+    ],
+    "opengl-sdl3-cmake/src/stb_image.h": [
+      {
+        "date": "2026-12-03T13:41:24.049Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      },
+      {
+        "date": "2026-12-03T13:41:24.134Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      },
+      {
+        "date": "2026-12-03T13:41:28.936Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 5
+      },
+      {
+        "date": "2026-12-03T13:42:17.863Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 49
+      }
+    ],
+    "upute.txt.git": [
+      {
+        "date": "2026-12-03T15:19:27.422Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 2
+      }
+    ],
+    "loner_exp.txt": [
+      {
+        "date": "2026-12-03T15:21:48.340Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 1
+      },
+      {
+        "date": "2026-12-03T15:21:55.266Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      },
+      {
+        "date": "2026-12-03T15:21:57.519Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      },
+      {
+        "date": "2026-12-03T15:21:58.529Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
+      }
+    ],
+    "opengl-sdl3-cmake/build/_deps/glm-src/glm/detail/setup.hpp": [
+      {
+        "date": "2026-12-03T15:26:57.266Z",
+        "user": {
+          "name": "Zekica123",
+          "email": "mihaelzec10@gmail.com"
+        },
+        "timeSpent": 0
       }
     ]
   }

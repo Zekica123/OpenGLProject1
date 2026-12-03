@@ -1,6 +1,7 @@
 #include <random>
 #include <iostream>
 #include <vector>
+#include <cstdlib>
 
 #include <SDL3/SDL.h>
 #include <glad/glad.h>
@@ -9,8 +10,31 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-//transofrm
+
+//transform
 #include <glm/gtc/matrix_transform.hpp>
+
+
+struct Missile
+{
+    float x;
+    float y;
+    float speed;
+    float age;
+    int color;
+};
+
+struct Explosion
+{
+    float x;
+    float y;
+
+    int frame;
+    float timer;
+
+    bool active;
+};
+
 
 int main()
 {
@@ -155,7 +179,6 @@ int main()
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
 
-        // space_bkg.jpeg je širine 547px (547 * 3 = 1641 bajt, nije djeljivo s 4!)
         glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
 
         GLenum bgFormat = (bgChannels == 4) ? GL_RGBA : GL_RGB;
@@ -225,6 +248,150 @@ int main()
 
     glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, lonerImgW, lonerImgH, 0, GL_RGB, GL_UNSIGNED_BYTE, lonerData);
     stbi_image_free(lonerData);
+    
+    // ==========================================
+    // 2.5. RUSHER SPRITESHEET
+    // ==========================================
+
+    int rusherImgW, rusherImgH, rusherChannels;
+
+    unsigned char* rusherData = stbi_load(
+        "assets/rusher.bmp",
+        &rusherImgW,
+        &rusherImgH,
+        &rusherChannels,
+        3
+    );
+
+    if (!rusherData)
+    {
+        std::cout << "Failed to load Rusher: "
+                  << stbi_failure_reason() << std::endl;
+        return -1;
+    }
+
+    GLuint rusherTex;
+
+    glGenTextures(1, &rusherTex);
+    glBindTexture(GL_TEXTURE_2D, rusherTex);
+
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+
+    glTexImage2D(
+        GL_TEXTURE_2D,
+        0,
+        GL_RGB,
+        rusherImgW,
+        rusherImgH,
+        0,
+        GL_RGB,
+        GL_UNSIGNED_BYTE,
+        rusherData
+    );
+
+    stbi_image_free(rusherData);
+    
+    // ==========================================
+    // 2.6. MISSILE TEXTURE
+    // ==========================================
+
+    int missileImgW, missileImgH, missileChannels;
+
+    GLuint missileTexture = 0;
+
+    unsigned char* missileData = stbi_load(
+        "assets/missile.bmp",
+        &missileImgW,
+        &missileImgH,
+        &missileChannels,
+        3
+    );
+
+    if (!missileData)
+    {
+        std::cout << "Failed to load missile.bmp!" << std::endl;
+    }
+    else
+    {
+        glGenTextures(1, &missileTexture);
+        glBindTexture(GL_TEXTURE_2D, missileTexture);
+
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+
+        glTexImage2D(
+            GL_TEXTURE_2D,
+            0,
+            GL_RGB,
+            missileImgW,
+            missileImgH,
+            0,
+            GL_RGB,
+            GL_UNSIGNED_BYTE,
+            missileData
+        );
+
+        stbi_image_free(missileData);
+    }
+    
+    
+    GLuint explosionTexture = 0;
+    
+    // ==========================================
+    // 2.7. EXPLOSION TEXTURE
+    // ==========================================
+
+    int explosionImgW, explosionImgH, explosionChannels;
+
+    unsigned char* explosionData = stbi_load(
+        "assets/explode64.bmp",
+        &explosionImgW,
+        &explosionImgH,
+        &explosionChannels,
+        3
+    );
+
+    if (!explosionData)
+    {
+        std::cout << "Failed to load explode64.bmp!" << std::endl;
+    }
+    else
+    {
+        glGenTextures(1, &explosionTexture);
+        glBindTexture(GL_TEXTURE_2D, explosionTexture);
+
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+
+        glTexImage2D(
+            GL_TEXTURE_2D,
+            0,
+            GL_RGB,
+            explosionImgW,
+            explosionImgH,
+            0,
+            GL_RGB,
+            GL_UNSIGNED_BYTE,
+            explosionData
+        );
+
+        stbi_image_free(explosionData);
+
+        std::cout << "Explosion spritesheet loaded!" << std::endl;
+        std::cout << "Width: " << explosionImgW << std::endl;
+        std::cout << "Height: " << explosionImgH << std::endl;
+    }
+    
     // ==========================================
     // 3. CREATE ONE SPACESHIP
     // ==========================================
@@ -277,7 +444,7 @@ int main()
 
 
     // ==========================================
-    // 5. CREATE VAO, VBO AND EBO
+    // 4. CREATE VAO, VBO AND EBO
     // ==========================================
 
     GLuint vao, vbo, ebo;
@@ -307,7 +474,7 @@ int main()
 
 
     // ==========================================
-    // 6. VERTEX SHADER
+    // 5. VERTEX SHADER
     // ==========================================
 
     const char* vertexShaderSource = R"glsl(
@@ -333,7 +500,7 @@ int main()
 
 
     // ==========================================
-    // 7. FRAGMENT SHADER
+    // 6. FRAGMENT SHADER
     // ==========================================
 
     const char* fragmentShaderSource = R"glsl(
@@ -366,7 +533,7 @@ int main()
 
 
     // ==========================================
-    // 8. COMPILE SHADERS
+    // 7. COMPILE SHADERS
     // ==========================================
 
     GLuint vertexShader = glCreateShader(GL_VERTEX_SHADER);
@@ -404,7 +571,7 @@ int main()
 
 
     // ==========================================
-    // 9. CREATE SHADER PROGRAM
+    // 8. CREATE SHADER PROGRAM
     // ==========================================
 
     GLuint shaderProgram = glCreateProgram();
@@ -429,7 +596,7 @@ int main()
 
 
     // ==========================================
-    // 10. CONFIGURE VERTEX ATTRIBUTES
+    // 9. CONFIGURE VERTEX ATTRIBUTES
     // ==========================================
 
     GLint posAttrib = glGetAttribLocation(shaderProgram, "position");
@@ -471,14 +638,15 @@ int main()
         (void*)(6 * sizeof(float))
     );
 
-    // CREATING BKG (VAO, VBO, EBO)
-
+    // ==========================================
+    // 9.1. BKG VERTICES
+    // ==========================================
+    
     float bgVertices[] = {
-        // pozicija (x, y, z)    // boja (bijela)     // UV (u, v)
-         1.0f,  1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    1.0f, 0.0f, // gore desno
-         1.0f, -1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    1.0f, 1.0f, // dolje desno
-        -1.0f, -1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    0.0f, 1.0f, // dolje lijevo
-        -1.0f,  1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    0.0f, 0.0f  // gore lijevo
+         1.0f,  1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    1.0f, 0.0f,
+         1.0f, -1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    1.0f, 1.0f, 
+        -1.0f, -1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    0.0f, 1.0f, 
+        -1.0f,  1.0f, 0.0f,      1.0f, 1.0f, 1.0f,    0.0f, 0.0f  
     };
 
     unsigned int bgIndices[] = {
@@ -506,9 +674,179 @@ int main()
 
     glEnableVertexAttribArray(texCoordAttrib);
     glVertexAttribPointer(texCoordAttrib, 2, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)(6 * sizeof(float)));
+    
+    // ==========================================
+    // 9.2. RUSHER VERTICES
+    // ==========================================
+
+    float rusherVertices[] = {
+        // Position          // Color          // UV
+         1.0f, 1.0f, 0.0f,   1.0f, 1.0f, 1.0f,  0.25f, 0.0f,
+         1.0f, 0.0f, 0.0f,   1.0f, 1.0f, 1.0f,  0.25f, 0.25f,
+         0.0f, 0.0f, 0.0f,   1.0f, 1.0f, 1.0f,  0.0f,  0.25f,
+         0.0f, 1.0f, 0.0f,   1.0f, 1.0f, 1.0f,  0.0f,  0.0f
+    };
+
+    unsigned int rusherIndices[] = {
+        0, 1, 3,
+        1, 2, 3
+    };
+
+    GLuint rusherVao, rusherVbo, rusherEbo;
+
+    glGenVertexArrays(1, &rusherVao);
+    glBindVertexArray(rusherVao);
+
+    glGenBuffers(1, &rusherVbo);
+    glBindBuffer(GL_ARRAY_BUFFER, rusherVbo);
+
+    glBufferData(
+        GL_ARRAY_BUFFER,
+        sizeof(rusherVertices),
+        rusherVertices,
+        GL_DYNAMIC_DRAW
+    );
+
+    glGenBuffers(1, &rusherEbo);
+    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, rusherEbo);
+
+    glBufferData(
+        GL_ELEMENT_ARRAY_BUFFER,
+        sizeof(rusherIndices),
+        rusherIndices,
+        GL_STATIC_DRAW
+    );
+
+    glEnableVertexAttribArray(posAttrib);
+    glVertexAttribPointer(posAttrib, 3, GL_FLOAT, GL_FALSE,
+                          8 * sizeof(float), (void*)0);
+
+    glEnableVertexAttribArray(colAttrib);
+    glVertexAttribPointer(colAttrib, 3, GL_FLOAT, GL_FALSE,
+                          8 * sizeof(float), (void*)(3 * sizeof(float)));
+
+    glEnableVertexAttribArray(texCoordAttrib);
+    glVertexAttribPointer(texCoordAttrib, 2, GL_FLOAT, GL_FALSE,
+                          8 * sizeof(float), (void*)(6 * sizeof(float)));
+    
+    
+    // ==========================================
+    // 9.3. EXPLOSION VERTICES
+    // ==========================================
+
+    float explosionVertices[] = {
+        // Position              // Color             // UV
+         1.0f, 1.0f, 0.0f,       1.0f, 1.0f, 1.0f,   1.0f, 0.0f,
+         1.0f, 0.0f, 0.0f,       1.0f, 1.0f, 1.0f,   1.0f, 1.0f,
+         0.0f, 0.0f, 0.0f,       1.0f, 1.0f, 1.0f,   0.0f, 1.0f,
+         0.0f, 1.0f, 0.0f,       1.0f, 1.0f, 1.0f,   0.0f, 0.0f
+    };
+
+    unsigned int explosionIndices[] = {
+        0, 1, 3,
+        1, 2, 3
+    };
+
+    GLuint explosionVao, explosionVbo, explosionEbo;
+
+    glGenVertexArrays(1, &explosionVao);
+    glBindVertexArray(explosionVao);
+
+    glGenBuffers(1, &explosionVbo);
+    glBindBuffer(GL_ARRAY_BUFFER, explosionVbo);
+
+    glBufferData(
+        GL_ARRAY_BUFFER,
+        sizeof(explosionVertices),
+        explosionVertices,
+        GL_DYNAMIC_DRAW
+    );
+
+    glGenBuffers(1, &explosionEbo);
+    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, explosionEbo);
+
+    glBufferData(
+        GL_ELEMENT_ARRAY_BUFFER,
+        sizeof(explosionIndices),
+        explosionIndices,
+        GL_STATIC_DRAW
+    );
+
+    glEnableVertexAttribArray(posAttrib);
+    glVertexAttribPointer(posAttrib, 3, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)0);
+
+    glEnableVertexAttribArray(colAttrib);
+    glVertexAttribPointer(colAttrib, 3, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)(3 * sizeof(float)));
+
+    glEnableVertexAttribArray(texCoordAttrib);
+    glVertexAttribPointer(texCoordAttrib, 2, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)(6 * sizeof(float)));
+    
+    // ==========================================
+    // 9.4. MISSILE VERTICES
+    // ==========================================
+
+    float missileVertices[] = {
+        // Position              // Color             // UV
+         1.0f, 1.0f, 0.0f,       1.0f, 1.0f, 1.0f,   1.0f, 0.0f,
+         1.0f, 0.0f, 0.0f,       1.0f, 1.0f, 1.0f,   1.0f, 1.0f,
+         0.0f, 0.0f, 0.0f,       1.0f, 1.0f, 1.0f,   0.0f, 1.0f,
+         0.0f, 1.0f, 0.0f,       1.0f, 1.0f, 1.0f,   0.0f, 0.0f
+    };
+
+    unsigned int missileIndices[] = {
+        0, 1, 3,
+        1, 2, 3
+    };
+
+    GLuint missileVao, missileVbo, missileEbo;
+
+    glGenVertexArrays(1, &missileVao);
+    glBindVertexArray(missileVao);
+
+    glGenBuffers(1, &missileVbo);
+    glBindBuffer(GL_ARRAY_BUFFER, missileVbo);
+
+    glBufferData(
+        GL_ARRAY_BUFFER,
+        sizeof(missileVertices),
+        missileVertices,
+        GL_DYNAMIC_DRAW
+    );
+
+    glGenBuffers(1, &missileEbo);
+    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, missileEbo);
+
+    glBufferData(
+        GL_ELEMENT_ARRAY_BUFFER,
+        sizeof(missileIndices),
+        missileIndices,
+        GL_STATIC_DRAW
+    );
+
+    glEnableVertexAttribArray(posAttrib);
+    glVertexAttribPointer(
+        posAttrib, 3, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)0
+    );
+
+    glEnableVertexAttribArray(colAttrib);
+    glVertexAttribPointer(
+        colAttrib, 3, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)(3 * sizeof(float))
+    );
+
+    glEnableVertexAttribArray(texCoordAttrib);
+    glVertexAttribPointer(
+        texCoordAttrib, 2, GL_FLOAT, GL_FALSE,
+        8 * sizeof(float), (void*)(6 * sizeof(float))
+    );
+    
 
     // ==========================================
-    // SETING UP ROCK VERTICES
+    // 9.5. ROCK VERTICES
     // ==========================================
 
     float rockVertices[] = {
@@ -543,8 +881,9 @@ int main()
 
     glEnableVertexAttribArray(texCoordAttrib);
     glVertexAttribPointer(texCoordAttrib, 2, GL_FLOAT, GL_FALSE, 8 * sizeof(float), (void*)(6 * sizeof(float)));
+    
     // ==========================================
-    // 10d. CREATE UNIT QUAD FOR LONER (4x4 SPRITE SHEET)
+    // 9.6. LONER VERTICES
     // ==========================================
 
     float lonerVertices[] = {
@@ -584,7 +923,7 @@ int main()
 
 
     // ==========================================
-    // 11. SET SHADER UNIFORMS
+    // 10. SET SHADER UNIFORMS
     // ==========================================
 
     glUseProgram(shaderProgram);
@@ -613,7 +952,7 @@ int main()
 
 
     // ==========================================
-    // 12. MAIN RENDER LOOP
+    // 11. MAIN RENDER LOOP
     // ==========================================
 
     SDL_Event windowEvent;
@@ -635,9 +974,11 @@ int main()
 
     // Movement speed
     float movementSpeed = 0.5f;
+    
     // ======================================================
-    // . 
+    // 11.1. ORTHOGRAPHIC PROJECTION AND PARALLAX ROCKS SETUP
     // ======================================================
+
     glm::mat4 ortho = glm::ortho(0.0f, 800.0f, 0.0f, 600.0f, -1.0f, 1.0f);
     float leftRockX = 0.0f;
     float leftRockY = 300.0f;
@@ -649,9 +990,11 @@ int main()
     float rightRockW = 200.0f;  
     float rightRockH = 112.0f;
     float rightRockSpeed = 200.0f;
+    
     // ======================================================
-    // . RANDOM NUMBER GENERATOR FOR Y POSITION OF LONER ASSET
+    // 11.2. RANDOM NUMBER FOR Y POSITION OF LONER ENEMY
     // ======================================================
+
     std::mt19937 rng(std::random_device{}());
     float lonerW = 64.0f;
     float lonerH = 64.0f;
@@ -666,6 +1009,59 @@ int main()
     float lonerAnimTimer = 0.0f;
     float lonerFrameDuration = 0.08f;
     
+    // ==========================================
+    // 11.3. RUSHER MOVEMENT AND ANIMATION
+    // ==========================================
+
+    float rusherW = 64.0f;
+    float rusherH = 48.0f;
+
+    float rusherX = 600.0f;
+    float rusherY = 250.0f;
+
+    float rusherSpeed = 100.0f;
+
+    // Animation
+    int rusherFrame = 0;
+
+    float rusherAnimTimer = 0.0f;
+    float rusherFrameDuration = 0.08f;
+    
+    // ==========================================
+    // 11.4. MISSILE VARIABLES
+    // ==========================================
+
+    std::vector<Missile> missiles;
+
+    float missileTimer = 0.0f;
+    float missileFireRate = 5.0f;
+
+    float missileW = 0.07f;
+    float missileH = 0.14f;
+    
+    // ==========================================
+    // 11.5. EXPLOSION VARIABLES
+    // ==========================================
+
+    Explosion explosion;
+
+    explosion.active = false;
+    std::cout << "Explosion spawned!" << std::endl;
+    explosion.frame = 0;
+    explosion.timer = 0.0f;
+
+    float explosionSpawnTimer = 0.0f;
+    float explosionSpawnRate = 3.0f;
+
+    float explosionFrameDuration = 0.08f;
+
+    float explosionW = 80.0f;
+    float explosionH = 80.0f;
+
+    // ==========================================
+    // 12. WHILE
+    // ==========================================
+
     while (running)
     {
         while (SDL_PollEvent(&windowEvent))
@@ -677,7 +1073,7 @@ int main()
         }
         
         // ==========================================
-        // DELTA TIME
+        // 12.1. DELTA TIME
         // ==========================================
 
         Uint64 currentTime = SDL_GetTicks();
@@ -685,10 +1081,100 @@ int main()
         float deltaTime = (currentTime - previousTime) / 1000.0f;
 
         previousTime = currentTime;
+        
+        // ==========================================
+        // 12.2.1. SPAWN RANDOM EXPLOSION
+        // ==========================================
+
+        explosionSpawnTimer += deltaTime;
+
+        if (!explosion.active && explosionSpawnTimer >= explosionSpawnRate)
+        {
+            explosion.x = (float)(rand() % 650 + 50);
+            explosion.y = (float)(rand() % 450 + 50);
+
+            explosion.frame = 0;
+            explosion.timer = 0.0f;
+            explosion.active = true;
+
+            explosionSpawnTimer = 0.0f;
+        }
+        
+        // ==========================================
+        // 12.2.2. UPDATE EXPLOSION ANIMATION
+        // ==========================================
+
+        if (explosion.active)
+        {
+            explosion.timer += deltaTime;
+
+            if (explosion.timer >= explosionFrameDuration)
+            {
+                explosion.frame++;
+                explosion.timer = 0.0f;
+            }
+
+            if (explosion.frame >= 10)
+            {
+                explosion.active = false;
+            }
+        }
+        
+        // ==========================================
+        // 12.3.1. AUTOMATIC MISSILE SHOOTING
+        // ==========================================
+
+        missileTimer += deltaTime;
+
+        if (missileTimer >= missileFireRate)
+        {
+            Missile newMissile;
+
+            newMissile.x = positionX - missileW / 2.0f;
+            newMissile.y = positionY + 0.105f;
+
+            newMissile.speed = 0.45f;
+            newMissile.age = 0.0f;
+            newMissile.color = 0;
+
+            missiles.push_back(newMissile);
+
+            missileTimer -= missileFireRate;
+        }
+        
+        // ==========================================
+        // 12.3.2. UPDATE MISSILES
+        // ==========================================
+
+        for (auto& missile : missiles)
+        {
+            // Move upwards
+            missile.y += missile.speed * deltaTime;
+
+            // Increase lifetime
+            missile.age += deltaTime;
+
+            
+            // Blue -> Green -> Red
+            missile.color = std::min((int)(missile.age / 1.5f), 2);
+        }
+
+        // Remove missiles outside the screen
+        missiles.erase(
+            std::remove_if(
+                missiles.begin(),
+                missiles.end(),
+                [](const Missile& missile)
+                {
+                    return missile.y > 1.05f;
+                }
+            ),
+            missiles.end()
+        );
 
 
         // ==========================================
-        // KEYBOARD INPUT
+        // 12.4.1. KEYBOARD INPUT
         // ==========================================
 
         const bool* keys = SDL_GetKeyboardState(nullptr);
@@ -753,7 +1239,7 @@ int main()
 
 
         // ==========================================
-        // MEASURE HOLDING TIME
+        // 12.4.2. MEASURE HOLDING TIME
         // ==========================================
 
         if (newDirection != direction)
@@ -773,7 +1259,7 @@ int main()
 
 
         // ==========================================
-        // SELECT SPRITE FRAME
+        // 12.4.3. SELECT SPRITE FRAME
         // ==========================================
 
         // Default: Frame 4
@@ -807,7 +1293,7 @@ int main()
 
 
         // ==========================================
-        // UPDATE TEXTURE COORDINATES
+        // 12.4.4. UPDATE TEXTURE COORDINATES
         // ==========================================
 
         float u0 = (float)currentFrame / 7.0f;
@@ -818,8 +1304,10 @@ int main()
         vertices[22] = u0;
         vertices[30] = u0;
 
+        // ==========================================
+        // 12.5. UPDATING VBO
+        // ==========================================
 
-        // Update VBO
         glBindBuffer(GL_ARRAY_BUFFER, vbo);
 
         glBufferSubData(
@@ -834,7 +1322,7 @@ int main()
 
         glUseProgram(shaderProgram);
 
-        // --- 1. Prvo nacrtaj statičnu pozadinu (nakon glClear!) ---
+        
         glm::mat4 bgModel = glm::mat4(1.0f);
         glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(bgModel));
 
@@ -843,22 +1331,22 @@ int main()
 
         glBindVertexArray(bgVao);
         glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
+    
+        // ==========================================
+        // 12.6. PARALLAX ROCKS
+        // ==========================================
 
-
-        // --- 1b. Pomakni i nacrtaj Parallax kamenje (između pozadine i broda) ---
         leftRockY -= leftRockSpeed * deltaTime;
-        if (leftRockY < -leftRockH) { // tek kad u potpunosti napusti dno (y = 0)
-            leftRockY = 600.0f;       // vrati iznad gornjeg ruba
-        }
+        if (leftRockY < -leftRockH) { 
+            leftRockY = 600.0f;       
 
         rightRockY -= rightRockSpeed * deltaTime;
-        if (rightRockY < -rightRockH) { // tek kad u potpunosti napusti dno (y = 0)
-            rightRockY = 600.0f;        // vrati iznad gornjeg ruba
+        if (rightRockY < -rightRockH) { 
+            rightRockY = 600.0f;        
         }
 
         glBindVertexArray(rockVao);
 
-        // Crtanje lijevog kamenja
         glm::mat4 leftRockModel = ortho
             * glm::translate(glm::mat4(1.0f), glm::vec3(leftRockX, leftRockY, 0.0f))
             * glm::scale(glm::mat4(1.0f), glm::vec3(leftRockW, leftRockH, 1.0f));
@@ -867,7 +1355,7 @@ int main()
         glBindTexture(GL_TEXTURE_2D, rocksLeftTex);
         glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
 
-        // Crtanje desnog kamenja
+        
         glm::mat4 rightRockModel = ortho
             * glm::translate(glm::mat4(1.0f), glm::vec3(rightRockX, rightRockY, 0.0f))
             * glm::scale(glm::mat4(1.0f), glm::vec3(rightRockW, rightRockH, 1.0f));
@@ -876,14 +1364,16 @@ int main()
         glBindTexture(GL_TEXTURE_2D, rocksRightTex);
         glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
 
-                // --- 1c. Update and draw Loner enemy (left-to-right with random Y respawn) ---
+        // ==========================================
+        // 12.7. LONER ENEMY
+        // ==========================================
+
         lonerX += lonerSpeed * deltaTime;
-        if (lonerX > 800.0f) { // Fully exited the right edge of the 800px viewport
-            lonerX = -lonerW;         // Respawn just outside the left edge
-            lonerY = lonerYDist(rng); // Assign a new random Y coordinate
+        if (lonerX > 800.0f) { 
+            lonerX = -lonerW;       
+            lonerY = lonerYDist(rng); 
         }
 
-        // Advance 4x4 sprite-sheet animation (16 frames total)
         lonerAnimTimer += deltaTime;
         if (lonerAnimTimer >= lonerFrameDuration) {
             lonerAnimTimer -= lonerFrameDuration;
@@ -906,7 +1396,6 @@ int main()
             glBufferSubData(GL_ARRAY_BUFFER, 0, sizeof(lonerVertices), lonerVertices);
         }
 
-        // Draw Loner using orthographic projection in pixel coordinates
         glm::mat4 lonerModel = ortho
             * glm::translate(glm::mat4(1.0f), glm::vec3(lonerX, lonerY, 0.0f))
             * glm::scale(glm::mat4(1.0f), glm::vec3(lonerW, lonerH, 1.0f));
@@ -917,8 +1406,100 @@ int main()
 
         glBindVertexArray(lonerVao);
         glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
+        
+        // ==========================================
+        // 12.8. RUSHER ENEMY
+        // ==========================================
 
-        // --- 2. Zatim nacrtaj svemirski brod preko pozadine ---
+        rusherAnimTimer += deltaTime;
+
+        if (rusherAnimTimer >= rusherFrameDuration)
+        {
+            rusherAnimTimer -= rusherFrameDuration;
+
+            rusherFrame = (rusherFrame + 1) % 24;
+
+            int col = rusherFrame % 4;
+            int row = rusherFrame / 4;
+
+            float u0 = col / 4.0f;
+            float u1 = (col + 1) / 4.0f;
+
+            float v0 = row / 6.0f;
+            float v1 = (row + 1) / 6.0f;
+
+            rusherVertices[6]  = u1;
+            rusherVertices[7]  = v0;
+
+            rusherVertices[14] = u1;
+            rusherVertices[15] = v1;
+
+            rusherVertices[22] = u0;
+            rusherVertices[23] = v1;
+
+            rusherVertices[30] = u0;
+            rusherVertices[31] = v0;
+
+            glBindBuffer(GL_ARRAY_BUFFER, rusherVbo);
+
+            glBufferSubData(
+                GL_ARRAY_BUFFER,
+                0,
+                sizeof(rusherVertices),
+                rusherVertices
+            );
+        }
+
+        // RUSHER VERTICAL MOVEMENT
+        rusherY += rusherSpeed * deltaTime;
+
+        if (rusherY > 600.0f - rusherH)
+        {
+            rusherY = 600.0f - rusherH;
+            rusherSpeed = -100.0f;
+        }
+
+        if (rusherY < 0.0f)
+        {
+            rusherY = 0.0f;
+            rusherSpeed = 100.0f;
+        }
+
+        // DRAW RUSHER
+        glm::mat4 rusherModel = ortho
+            * glm::translate(
+                glm::mat4(1.0f),
+                glm::vec3(rusherX, rusherY, 0.0f)
+            )
+            * glm::scale(
+                glm::mat4(1.0f),
+                glm::vec3(rusherW, rusherH, 1.0f)
+            );
+
+        glUniformMatrix4fv(
+            modelLocation,
+            1,
+            GL_FALSE,
+            glm::value_ptr(rusherModel)
+        );
+
+        glActiveTexture(GL_TEXTURE0);
+        glBindTexture(GL_TEXTURE_2D, rusherTex);
+
+        glBindVertexArray(rusherVao);
+
+        glDrawElements(
+            GL_TRIANGLES,
+            6,
+            GL_UNSIGNED_INT,
+            0
+        );
+        
+
+        // ==========================================
+        // 12.9. SPACESHIP
+        // ==========================================
+
         // Create model matrix
         glm::mat4 model = glm::mat4(1.0f);
 
@@ -950,6 +1531,163 @@ int main()
             GL_UNSIGNED_INT,
             0
         );
+        
+        // ==========================================
+        // 12.10. MISSILES
+        // ==========================================
+
+        glBindVertexArray(missileVao);
+
+        for (const auto& missile : missiles)
+        {
+            // Use the single missile spritesheet
+            glActiveTexture(GL_TEXTURE0);
+            glBindTexture(GL_TEXTURE_2D, missileTexture);
+
+            float x0, x1, y0, y1;
+
+            
+            // ==========================================
+            // SELECT MISSILE COLOR
+            // ==========================================
+
+            if (missile.color == 0)
+            {
+                // BLUE missile
+                x0 = 2.0f / 32.0f;
+                x1 = 9.0f / 32.0f;
+                y0 = 32.0f / 48.0f;
+                y1 = 48.0f / 48.0f;
+            }
+            else if (missile.color == 1)
+            {
+                // GREEN missile
+                x0 = 3.0f / 32.0f;
+                x1 = 8.0f / 32.0f;
+                y0 = 16.0f / 48.0f;
+                y1 = 30.0f / 48.0f;
+            }
+            else
+            {
+                // RED missile
+                x0 = 6.0f / 32.0f;
+                x1 = 11.0f / 32.0f;
+                y0 = 0.0f / 48.0f;
+                y1 = 12.0f / 48.0f;
+            }
+
+            // Update texture coordinates
+            missileVertices[6]  = x1;
+            missileVertices[7]  = y0;
+
+            missileVertices[14] = x1;
+            missileVertices[15] = y1;
+
+            missileVertices[22] = x0;
+            missileVertices[23] = y1;
+
+            missileVertices[30] = x0;
+            missileVertices[31] = y0;
+
+            // Send updated vertices to GPU
+            glBindBuffer(GL_ARRAY_BUFFER, missileVbo);
+
+            glBufferSubData(
+                GL_ARRAY_BUFFER,
+                0,
+                sizeof(missileVertices),
+                missileVertices
+            );
+
+            // Create model matrix
+            glm::mat4 missileModel = glm::mat4(1.0f);
+
+            missileModel = glm::translate(
+                missileModel,
+                glm::vec3(missile.x, missile.y, 0.0f)
+            );
+
+            missileModel = glm::scale(
+                missileModel,
+                glm::vec3(missileW, missileH, 1.0f)
+            );
+
+            glUniformMatrix4fv(
+                modelLocation,
+                1,
+                GL_FALSE,
+                glm::value_ptr(missileModel)
+            );
+
+            // Draw missile
+            glDrawElements(
+                GL_TRIANGLES,
+                6,
+                GL_UNSIGNED_INT,
+                0
+            );
+        }
+        
+        // ==========================================
+        // 12.11. EXPLOSION
+        // ==========================================
+
+        if (explosion.active)
+        {
+            glActiveTexture(GL_TEXTURE0);
+            glBindTexture(GL_TEXTURE_2D, explosionTexture);
+
+            int col = explosion.frame % 5;
+            int row = explosion.frame / 5;
+
+            float x0 = col / 5.0f;
+            float x1 = (col + 1) / 5.0f;
+
+            float y0 = row / 2.0f;
+            float y1 = (row + 1) / 2.0f;
+
+            explosionVertices[6]  = x1;
+            explosionVertices[7]  = y0;
+
+            explosionVertices[14] = x1;
+            explosionVertices[15] = y1;
+
+            explosionVertices[22] = x0;
+            explosionVertices[23] = y1;
+
+            explosionVertices[30] = x0;
+            explosionVertices[31] = y0;
+
+            glBindVertexArray(explosionVao);
+            glBindBuffer(GL_ARRAY_BUFFER, explosionVbo);
+
+            glBufferSubData(
+                GL_ARRAY_BUFFER,
+                0,
+                sizeof(explosionVertices),
+                explosionVertices
+            );
+
+            // Create explosion model matrix
+            glm::mat4 explosionModel = ortho
+                * glm::translate(
+                    glm::mat4(1.0f),
+                    glm::vec3(explosion.x, explosion.y, 0.0f)
+                )
+                * glm::scale(
+                    glm::mat4(1.0f),
+                    glm::vec3(explosionW, explosionH, 1.0f)
+                );
+            
+            glUniformMatrix4fv(
+                modelLocation,
+                1,
+                GL_FALSE,
+                glm::value_ptr(explosionModel)
+            );
+
+            glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
+        }
 
         SDL_GL_SwapWindow(window);
     }
@@ -964,30 +1702,65 @@ int main()
     glDeleteBuffers(1, &vbo);
     glDeleteBuffers(1, &ebo);
 
-    // Bkg clean-up
+    // ==========================================
+    // 13.1. BACKGROUND CLEANUP
+    // ==========================================
+
     glDeleteTextures(1, &bgTexture);
     glDeleteVertexArrays(1, &bgVao);
     glDeleteBuffers(1, &bgVbo);
     glDeleteBuffers(1, &bgEbo);
 
-    // Parallax rocks clean-up
+    // ==========================================
+    // 13.2. PARALLAX ROCKS CLEANUP
+    // =========================================
+
     glDeleteTextures(1, &rocksLeftTex);
     glDeleteTextures(1, &rocksRightTex);
     glDeleteVertexArrays(1, &rockVao);
     glDeleteBuffers(1, &rockVbo);
     glDeleteBuffers(1, &rockEbo);
 
-    // Loner enemy clean-up
+    // ==========================================
+    // 13.3. LONER ENEMY CLEANUP
+    // =========================================
+
     glDeleteTextures(1, &lonerTex);
     glDeleteVertexArrays(1, &lonerVao);
     glDeleteBuffers(1, &lonerVbo);
     glDeleteBuffers(1, &lonerEbo);
+    
+    // ==========================================
+    // 13.4. MISSILE CLEANUP
+    // ==========================================
+
+    glDeleteTextures(1, &missileTexture);
+    glDeleteVertexArrays(1, &missileVao);
+    glDeleteBuffers(1, &missileVbo);
+    glDeleteBuffers(1, &missileEbo);
+    
+    // ==========================================
+    // 13.5. EXPLOSION CLEANUP
+    // ==========================================
+
+    glDeleteTextures(1, &explosionTexture);
+    glDeleteVertexArrays(1, &explosionVao);
+    glDeleteBuffers(1, &explosionVbo);
+    glDeleteBuffers(1, &explosionEbo);
+    
+    // ==========================================
+    // 13.6. RUSHER CLEANUP
+    // ==========================================
+
+    glDeleteTextures(1, &rusherTex);
+    glDeleteVertexArrays(1, &rusherVao);
+    glDeleteBuffers(1, &rusherVbo);
+    glDeleteBuffers(1, &rusherEbo);
 
     glDeleteProgram(shaderProgram);
-
     SDL_GL_DestroyContext(context);
     SDL_DestroyWindow(window);
     SDL_Quit();
-
+    
     return 0;
 }
