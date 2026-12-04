@@ -10,7 +10,6 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-
 //transform
 #include <glm/gtc/matrix_transform.hpp>
 
@@ -55,7 +54,7 @@ int main()
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_MINOR_VERSION, 3);
 
     SDL_Window* window = SDL_CreateWindow(
-        "Seven Spaceships",
+        "CG - Project 1",
         800,
         600,
         SDL_WINDOW_OPENGL
@@ -173,9 +172,9 @@ int main()
         GLuint bgTexture;
         glGenTextures(1, &bgTexture);
         glBindTexture(GL_TEXTURE_2D, bgTexture);
-
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
+        // Linear scaling
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
 
@@ -393,51 +392,24 @@ int main()
     }
     
     // ==========================================
-    // 3. CREATE ONE SPACESHIP
+    // 3. SPACESHIP VERTICES
     // ==========================================
-    std::vector<float> vertices;
-    std::vector<unsigned int> indices;
+    
+    float halfW = 0.045f;
+    float halfH = 0.105f; 
 
-    // Size of one spaceship
-    float spriteWidth = 0.09f;
-    float spriteHeight = 0.21f;
-
-    // Starting frame: FRAME 4 (index 3)
     float u0 = 3.0f / 7.0f;
     float u1 = 4.0f / 7.0f;
 
-    // One rectangle with four vertices
+    
+    float spaceshipVertice[] = {
+         halfW,  halfH, 0.0f,  1.0f, 1.0f, 1.0f,   u1, 0.0f,
+         halfW, -halfH, 0.0f,  1.0f, 1.0f, 1.0f,   u1, 1.0f,
+        -halfW, -halfH, 0.0f,  1.0f, 1.0f, 1.0f,   u0, 1.0f,
+        -halfW,  halfH, 0.0f,  1.0f, 1.0f, 1.0f,   u0, 0.0f 
+    };
 
-    // Top right
-    vertices.insert(vertices.end(), {
-        spriteWidth / 2.0f, spriteHeight / 2.0f, 0.0f,
-        1.0f, 1.0f, 1.0f,
-        u1, 0.0f
-    });
-
-    // Bottom right
-    vertices.insert(vertices.end(), {
-        spriteWidth / 2.0f, -spriteHeight / 2.0f, 0.0f,
-        1.0f, 1.0f, 1.0f,
-        u1, 1.0f
-    });
-
-    // Bottom left
-    vertices.insert(vertices.end(), {
-        -spriteWidth / 2.0f, -spriteHeight / 2.0f, 0.0f,
-        1.0f, 1.0f, 1.0f,
-        u0, 1.0f
-    });
-
-    // Top left
-    vertices.insert(vertices.end(), {
-        -spriteWidth / 2.0f, spriteHeight / 2.0f, 0.0f,
-        1.0f, 1.0f, 1.0f,
-        u0, 0.0f
-    });
-
-    // Two triangles = one rectangle
-    indices = {
+    unsigned int spaceshipIndices[] = {
         0, 1, 3,
         1, 2, 3
     };
@@ -457,8 +429,8 @@ int main()
 
     glBufferData(
         GL_ARRAY_BUFFER,
-        vertices.size() * sizeof(float),
-        vertices.data(),
+        sizeof(spaceshipVertice),
+        spaceshipVertice,
         GL_STATIC_DRAW
     );
 
@@ -467,8 +439,8 @@ int main()
 
     glBufferData(
         GL_ELEMENT_ARRAY_BUFFER,
-        indices.size() * sizeof(unsigned int),
-        indices.data(),
+        sizeof(spaceshipIndices),
+        spaceshipIndices,
         GL_STATIC_DRAW
     );
 
@@ -961,19 +933,8 @@ int main()
     // Time measurement
     Uint64 previousTime = SDL_GetTicks();
 
-    // How long the key has been held
-    float heldTime = 0.0f;
-
-    // Current direction
-    int direction = 0;
-    
-    
-    // Spaceship movement
-    float positionX = 0.0f;
-    float positionY = 0.0f;
-
-    // Movement speed
-    float movementSpeed = 0.5f;
+    float positionX = (400.0f / 800.0f) * 2.0f - 1.0f;
+    float positionY = (150.0f / 600.0f) * 2.0f - 1.0f;
     
     // ======================================================
     // 11.1. ORTHOGRAPHIC PROJECTION AND PARALLAX ROCKS SETUP
@@ -1000,9 +961,9 @@ int main()
     float lonerH = 64.0f;
     std::uniform_real_distribution<float> lonerYDist(0.0f, 600.0f - lonerH);
 
-    float lonerX = -lonerW;          // Start just outside the left edge
-    float lonerY = lonerYDist(rng);  // Initial random Y inside the 600px viewport
-    float lonerSpeed = 180.0f;       // Horizontal speed in pixels per second
+    float lonerX = -lonerW;          
+    float lonerY = lonerYDist(rng);  
+    float lonerSpeed = 180.0f;       
 
     // Loner 4x4 sprite-sheet animation state (16 frames)
     int lonerFrame = 0;
@@ -1172,150 +1133,6 @@ int main()
             missiles.end()
         );
 
-
-        // ==========================================
-        // 12.4.1. KEYBOARD INPUT
-        // ==========================================
-
-        const bool* keys = SDL_GetKeyboardState(nullptr);
-        
-        // ==========================================
-        // VERTICAL MOVEMENT - W / S
-        // ==========================================
-
-        // Move up
-        if (keys[SDL_SCANCODE_W])
-        {
-            positionY += movementSpeed * deltaTime;
-        }
-
-        // Move down
-        if (keys[SDL_SCANCODE_S])
-        {
-            positionY -= movementSpeed * deltaTime;
-        }
-
-        // Keep spaceship inside screen
-        if (positionY > 0.89f)
-        {
-            positionY = 0.89f;
-        }
-
-        if (positionY < -0.89f)
-        {
-            positionY = -0.89f;
-        }
-        
-        // Horizontal movement
-
-        if (keys[SDL_SCANCODE_A])
-        {
-            positionX -= movementSpeed * deltaTime;
-        }
-
-        if (keys[SDL_SCANCODE_D])
-        {
-            positionX += movementSpeed * deltaTime;
-        }
-
-        int newDirection = 0;
-
-        if (keys[SDL_SCANCODE_A])
-        {
-            newDirection = -1;
-        }
-        else if (keys[SDL_SCANCODE_D])
-        {
-            newDirection = 1;
-        }
-        
-        // Screen boundaries
-
-        if (positionX > 0.89f)
-            positionX = 0.89f;
-
-        if (positionX < -0.89f)
-            positionX = -0.89f;
-
-
-        // ==========================================
-        // 12.4.2. MEASURE HOLDING TIME
-        // ==========================================
-
-        if (newDirection != direction)
-        {
-            heldTime = 0.0f;
-            direction = newDirection;
-        }
-
-        if (direction != 0)
-        {
-            heldTime += deltaTime;
-        }
-        else
-        {
-            heldTime = 0.0f;
-        }
-
-
-        // ==========================================
-        // 12.4.3. SELECT SPRITE FRAME
-        // ==========================================
-
-        // Default: Frame 4
-        int currentFrame = 3;
-
-        // How far the spaceship tilts
-        int step = 0;
-
-        if (heldTime >= 0.15f)
-        {
-            step = 3;
-        }
-        else if (heldTime >= 0.10f)
-        {
-            step = 2;
-        }
-        else if (heldTime >= 0.05f)
-        {
-            step = 1;
-        }
-
-        // Select left or right frame
-        if (direction == -1)
-        {
-            currentFrame = 3 - step;
-        }
-        else if (direction == 1)
-        {
-            currentFrame = 3 + step;
-        }
-
-
-        // ==========================================
-        // 12.4.4. UPDATE TEXTURE COORDINATES
-        // ==========================================
-
-        float u0 = (float)currentFrame / 7.0f;
-        float u1 = (float)(currentFrame + 1) / 7.0f;
-
-        vertices[6]  = u1;
-        vertices[14] = u1;
-        vertices[22] = u0;
-        vertices[30] = u0;
-
-        // ==========================================
-        // 12.5. UPDATING VBO
-        // ==========================================
-
-        glBindBuffer(GL_ARRAY_BUFFER, vbo);
-
-        glBufferSubData(
-            GL_ARRAY_BUFFER,
-            0,
-            vertices.size() * sizeof(float),
-            vertices.data()
-        );
 
         glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
@@ -1500,38 +1317,13 @@ int main()
         // ==========================================
         // 12.9. SPACESHIP
         // ==========================================
+        glm::mat4 model = glm::translate(glm::mat4(1.0f), glm::vec3(positionX, positionY, 0.0f));
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(model));
 
-        // Create model matrix
-        glm::mat4 model = glm::mat4(1.0f);
-
-        // Move spaceship vertically
-        model = glm::translate(
-            model,
-            glm::vec3(positionX, positionY, 0.0f)
-        );
-
-        // Send updated matrix to GPU
-        glUniformMatrix4fv(
-            modelLocation,
-            1,
-            GL_FALSE,
-            glm::value_ptr(model)
-        );
-        
-        
         glActiveTexture(GL_TEXTURE0);
         glBindTexture(GL_TEXTURE_2D, texture);
-
         glBindVertexArray(vao);
-
-        // Draw all seven spaceships
-        // 7 spaceships x 6 indices = 42 indices
-        glDrawElements(
-            GL_TRIANGLES,
-            6,
-            GL_UNSIGNED_INT,
-            0
-        );
+        glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
         
         // ==========================================
         // 12.10. MISSILES
